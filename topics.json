@@ -78,7 +78,8 @@
       "id": "poveglia",
       "title": "Poveglia Island, Italy — duniya ka sabse bhootiya tapu",
       "type": "world-ghost",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-11-30"
     },
     {
       "id": "jatinga",
@@ -274,6 +275,13 @@
       "type": "world-ghost",
       "status": "done",
       "date": "2026-11-28"
+    },
+    {
+      "id": "dwarka",
+      "title": "Samandar mein doobi Dwarka — Krishna ki nagri ki khoj (ASI 2025)",
+      "type": "india-mystery",
+      "status": "done",
+      "date": "2026-11-30"
     }
   ]
 }

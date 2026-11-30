@@ -1,0 +1,256 @@
+{
+ "id": "poveglia",
+ "style": "3d",
+ "voice": "hi-IN-MadhurNeural",
+ "pitch": "-2Hz",
+ "notes": "Facts: Poveglia, small island in the Venetian lagoon near Venice, Italy. 1793: plague cases on ships led to it becoming a confinement station (lazaretto) for the sick. Legends (lokkatha): mass plague burials and burnings, soil full of ash (exaggerated/unverified); a doctor who tormented patients and fell from the bell tower (no evidence). In the 20th century a hospital operated there until 1968; then abandoned, visits needed permission. 2014: put up for auction by the state; locals' group 'Poveglia per tutti' campaigned; in 2025 it won a concession to turn it into a public lagoon park for residents (NPR July 2026: six-year concession to 2031).",
+ "scenes": [
+  {
+   "id": "hook",
+   "mood": "creepy",
+   "hi": "इटली का एक टापू, जहाँ जाना मना था, और कहते हैं इसकी मिट्टी में हज़ारों लाशें दफन हैं!",
+   "en": "*ITALY ka ek taapu, jahan jaana *MANA tha, aur kehte hain iski mitti mein *HAZAARON laashein *DAFAN hain!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "boom",
+     "gain": 0.7
+    },
+    {
+     "at": "start",
+     "sfx": "wind",
+     "gain": 0.4
+    },
+    {
+     "at": "mana",
+     "sfx": "hit",
+     "gain": 0.7
+    },
+    {
+     "at": "dafan",
+     "sfx": "ghost",
+     "gain": 0.65
+    }
+   ]
+  },
+  {
+   "id": "place",
+   "mood": "mystery",
+   "hi": "ये है वेनिस के पास, पोवेलिया टापू।",
+   "en": "Ye hai *VENICE ke paas, *POVEGLIA taapu.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "poveglia",
+     "sfx": "bell",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "plague",
+   "mood": "sad",
+   "hi": "1793 में, प्लेग फैला, और बीमारों को यहाँ अलग रखा जाने लगा।",
+   "en": "*1793 mein, *PLAGUE phaila, aur beemaaron ko yahan *ALAG rakha jaane laga.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "plague",
+     "sfx": "heartbeat",
+     "gain": 0.5
+    },
+    {
+     "at": "alag",
+     "sfx": "creak",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "legend",
+   "mood": "creepy",
+   "hi": "लोककथा कहती है, यहाँ अनगिनत लाशें जलाई और दफनाई गईं।",
+   "en": "Lokkatha kehti hai, yahan *ANGINAT laashein *JALAYI aur dafnaai gayi.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "fire",
+     "gain": 0.5
+    },
+    {
+     "at": "anginat",
+     "sfx": "ghost",
+     "gain": 0.6
+    },
+    {
+     "at": "jalayi",
+     "sfx": "rumble",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "hospital",
+   "mood": "tense",
+   "hi": "फिर बीसवीं सदी में यहाँ एक अस्पताल बना, जो 1968 में बंद हो गया।",
+   "en": "Phir *BEESVI sadi mein yahan ek *ASPATAAL bana, jo *1968 mein band ho gaya.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "aspataal",
+     "sfx": "creak",
+     "gain": 0.6
+    },
+    {
+     "at": "1968",
+     "sfx": "hit",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "doctor",
+   "mood": "creepy",
+   "hi": "कहानी है, एक डॉक्टर मरीज़ों पर ज़ुल्म करता था, और घंटाघर से गिरकर मरा!",
+   "en": "Kahani hai, ek *DOCTOR mareezon par *ZULM karta tha, aur *GHANTAGHAR se girkar mara!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "heartbeat",
+     "gain": 0.5
+    },
+    {
+     "at": "zulm",
+     "sfx": "ghost",
+     "gain": 0.55
+    },
+    {
+     "at": "ghantaghar",
+     "sfx": "bell",
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "id": "truth",
+   "mood": "mystery",
+   "hi": "पर इस डॉक्टर का कोई सबूत नहीं मिलता।",
+   "en": "Par is doctor ka koi *SABOOT nahi milta.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "saboot",
+     "sfx": "stamp",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "closed",
+   "mood": "creepy",
+   "hi": "दशकों तक टापू वीरान रहा, बिना इजाज़त जाना मना था।",
+   "en": "Dashakon tak taapu *VEERAAN raha, bina *IJAAZAT jaana mana tha.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "wind",
+     "gain": 0.45
+    },
+    {
+     "at": "veeraan",
+     "sfx": "shimmer_dark",
+     "gain": 0.55
+    },
+    {
+     "at": "ijaazat",
+     "sfx": "hit",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "today",
+   "mood": "calm",
+   "hi": "और अब? 2025 में स्थानीय लोगों ने इसे जीत लिया, ये बनेगा शहर वालों का पार्क!",
+   "en": "Aur ab? *2025 mein sthaniya logon ne ise *JEET liya, ye banega shehar waalon ka *PARK!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "riser",
+     "gain": 0.45
+    },
+    {
+     "at": "jeet",
+     "sfx": "stamp",
+     "gain": 0.65
+    },
+    {
+     "at": "park",
+     "sfx": "chime",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "mood": "tense",
+   "hi": "भूतिया टापू, या सिर्फ अफवाह? कमेंट में बताओ, और ऐसे ही रहस्यों के लिए इतिहास के भूत को सब्सक्राइब करो!",
+   "en": "*BHOOTIYA taapu, ya sirf *AFWAAH? Comment mein batao, aur aise hi rahasyon ke liye *ITIHAAS *KE *BHOOT ko *SUBSCRIBE karo!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "heartbeat",
+     "gain": 0.45
+    },
+    {
+     "at": "bhootiya",
+     "sfx": "ghost",
+     "gain": 0.45
+    },
+    {
+     "at": "comment",
+     "sfx": "pop",
+     "gain": 0.6
+    },
+    {
+     "at": "itihaas",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.5
+    },
+    {
+     "at": "subscribe",
+     "sfx": "pop",
+     "off": 0.13,
+     "gain": 0.8
+    },
+    {
+     "at": "subscribe",
+     "sfx": "ding",
+     "off": 0.27,
+     "gain": 0.7
+    }
+   ]
+  }
+ ]
+}

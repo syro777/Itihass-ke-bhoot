@@ -1,0 +1,264 @@
+{
+ "id": "dwarka",
+ "style": "3d",
+ "voice": "hi-IN-MadhurNeural",
+ "pitch": "-2Hz",
+ "notes": "Facts: Dwarka, Gujarat coast. Mahabharata (Mausala Parva) says the sea submerged Krishna's Dwaraka after he left (scripture/legend). 1980s marine archaeology by S.R. Rao (NIO) found submerged stone structures, stone anchors and pottery off Dwarka and Bet Dwarka; Rao linked them to the Mahabharata city; dating is debated (NIO 2003: Late Harappan to medieval artefacts). Feb 2025: ASI's revived Underwater Archaeology Wing began explorations off Dwarka after ~20 years (Alok Tripathi); excavation at Bet Dwarka from Dec 2025; May 2026 report: phase 1 found ~2,000-year-old trade links; five sites planned up to 2030. No firm proof yet that remains are Krishna's Dwarka.",
+ "scenes": [
+  {
+   "id": "hook",
+   "mood": "mystery",
+   "hi": "क्या समंदर के नीचे आज भी, भगवान कृष्ण की नगरी द्वारका दबी है?",
+   "en": "Kya *SAMANDAR ke neeche aaj bhi, bhagwan *KRISHNA ki nagri *DWARKA dabi hai?",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "boom",
+     "gain": 0.6
+    },
+    {
+     "at": "start",
+     "sfx": "splash",
+     "gain": 0.5
+    },
+    {
+     "at": "krishna",
+     "sfx": "chime",
+     "gain": 0.55
+    },
+    {
+     "at": "dwarka",
+     "sfx": "shimmer",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "legend",
+   "mood": "royal",
+   "hi": "महाभारत कहता है, कृष्ण के जाने के बाद, समंदर ने पूरी द्वारका निगल ली।",
+   "en": "*MAHABHARAT kehta hai, Krishna ke jaane ke baad, samandar ne poori Dwarka *NIGAL li.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "mahabharat",
+     "sfx": "bell",
+     "gain": 0.5
+    },
+    {
+     "at": "nigal",
+     "sfx": "crash",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "rao",
+   "mood": "mystery",
+   "hi": "1980 के दशक में, वैज्ञानिक एस आर राव की टीम ने समंदर में गोता लगाया।",
+   "en": "*1980 ke dashak mein, vaigyanik *S *R *RAO ki team ne samandar mein *GOTA lagaya.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "gota",
+     "sfx": "splash",
+     "gain": 0.65
+    }
+   ]
+  },
+  {
+   "id": "found",
+   "mood": "climax",
+   "hi": "पानी में मिलीं पत्थर की दीवारें, पत्थर के लंगर, और पुराने बर्तन!",
+   "en": "Paani mein mili patthar ki *DEEWAREIN, patthar ke *LANGAR, aur purane *BARTAN!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "riser",
+     "gain": 0.45
+    },
+    {
+     "at": "deewarein",
+     "sfx": "stamp",
+     "gain": 0.6
+    },
+    {
+     "at": "langar",
+     "sfx": "hit",
+     "gain": 0.6
+    },
+    {
+     "at": "bartan",
+     "sfx": "chime",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "claim",
+   "mood": "royal",
+   "hi": "राव ने कहा, ये महाभारत वाली द्वारका हो सकती है!",
+   "en": "Rao ne kaha, ye *MAHABHARAT wali *DWARKA ho sakti hai!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "dwarka",
+     "sfx": "shimmer",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "debate",
+   "mood": "tense",
+   "hi": "पर कई वैज्ञानिकों ने उम्र पर सवाल उठाए, सबूत पक्के नहीं थे।",
+   "en": "Par kai vaigyanikon ne *UMRA par sawaal uthaye, saboot *PAKKE nahi the.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "umra",
+     "sfx": "tick",
+     "gain": 0.5
+    },
+    {
+     "at": "pakke",
+     "sfx": "hit",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "asi",
+   "mood": "tense",
+   "hi": "फिर 2025 में, बीस साल बाद, एएसआई के गोताखोर फिर समंदर में उतरे!",
+   "en": "Phir *2025 mein, *BEES saal baad, *ASI ke gotakhor phir samandar mein utre!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "asi",
+     "sfx": "stamp",
+     "gain": 0.6
+    },
+    {
+     "at": "utre",
+     "sfx": "splash",
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "id": "now",
+   "mood": "mystery",
+   "hi": "बेट द्वारका में खुदाई में, करीब दो हज़ार साल पुराने व्यापार के निशान मिले।",
+   "en": "*BET *DWARKA mein khudai mein, kareeb *DO *HAZAAR saal purane vyapaar ke nishaan mile.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "do",
+     "sfx": "stamp",
+     "gain": 0.6
+    },
+    {
+     "at": "nishaan",
+     "sfx": "shimmer",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "truth",
+   "mood": "mystery",
+   "hi": "पर कृष्ण की द्वारका का पक्का सबूत? अभी नहीं। खोज 2030 तक चलेगी!",
+   "en": "Par Krishna ki Dwarka ka *PAKKA saboot? Abhi *NAHI. Khoj *2030 tak chalegi!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "nahi",
+     "sfx": "hit",
+     "gain": 0.6
+    },
+    {
+     "at": "2030",
+     "sfx": "riser",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "mood": "tense",
+   "hi": "मिलेगी कृष्ण की द्वारका, या नहीं? कमेंट में बताओ, और ऐसे ही रहस्यों के लिए इतिहास के भूत को सब्सक्राइब करो!",
+   "en": "*MILEGI Krishna ki Dwarka, ya *NAHI? Comment mein batao, aur aise hi rahasyon ke liye *ITIHAAS *KE *BHOOT ko *SUBSCRIBE karo!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "heartbeat",
+     "gain": 0.45
+    },
+    {
+     "at": "milegi",
+     "sfx": "shimmer",
+     "gain": 0.45
+    },
+    {
+     "at": "comment",
+     "sfx": "pop",
+     "gain": 0.6
+    },
+    {
+     "at": "itihaas",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.5
+    },
+    {
+     "at": "subscribe",
+     "sfx": "pop",
+     "off": 0.13,
+     "gain": 0.8
+    },
+    {
+     "at": "subscribe",
+     "sfx": "ding",
+     "off": 0.27,
+     "gain": 0.7
+    }
+   ]
+  }
+ ]
+}
