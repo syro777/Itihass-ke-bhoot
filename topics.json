@@ -282,6 +282,20 @@
       "type": "india-mystery",
       "status": "done",
       "date": "2026-11-30"
+    },
+    {
+      "id": "mummy-pharaoh",
+      "title": "Agar aap Firaun hote — marne ke baad mummy kaise banti (Zack-style)",
+      "type": "world-history",
+      "status": "done",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "kaala-paani",
+      "title": "Agar aapko Kaala Paani ki saza milti — Cellular Jail (Zack-style)",
+      "type": "india-history",
+      "status": "done",
+      "date": "2026-12-01"
     }
   ]
 }

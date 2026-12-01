@@ -1,0 +1,287 @@
+{
+ "id": "mummy-pharaoh",
+ "style": "3d",
+ "voice": "hi-IN-MadhurNeural",
+ "pitch": "-2Hz",
+ "notes": "Facts: Ancient Egyptian mummification (elite), described by Herodotus c. 450 BCE; whole process about 70 days. Brain usually removed through the nose with a hooked rod (perforating the ethmoid bone) and discarded. Incision on the left side of the abdomen; lungs, liver, stomach and intestines removed and preserved in four canopic jars; heart left in the body (believed weighed in the afterlife). Body dried with natron salt for about 35-40 days, then packed, oiled and wrapped in many layers of linen with amulets. From the 12th to the 17th century European apothecaries sold powdered mummy ('mumia') as medicine.",
+ "scenes": [
+  {
+   "id": "hook",
+   "mood": "tense",
+   "hi": "अगर आप तीन हज़ार साल पहले मिस्र के फिरौन होते, तो मरने के बाद, आपका दिमाग नाक से बाहर खींचा जाता!",
+   "en": "Agar aap *TEEN *HAZAAR saal pehle Misr ke *FIRAUN hote, to marne ke baad, aapka *DIMAAG naak se bahar kheencha jaata!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "boom",
+     "gain": 0.6
+    },
+    {
+     "at": "firaun",
+     "sfx": "chime",
+     "gain": 0.5
+    },
+    {
+     "at": "dimaag",
+     "sfx": "hit",
+     "gain": 0.75
+    }
+   ]
+  },
+  {
+   "id": "hookrod",
+   "mood": "tense",
+   "hi": "एक लंबा हुक, आपकी नाक में डालकर, दिमाग को टुकड़ों में बाहर निकाला जाता।",
+   "en": "Ek lamba *HOOK, aapki *NAAK mein daalkar, dimaag ko *TUKDON mein bahar nikala jaata.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "hook",
+     "sfx": "glitch",
+     "gain": 0.45
+    },
+    {
+     "at": "naak",
+     "sfx": "pop",
+     "gain": 0.6
+    },
+    {
+     "at": "tukdon",
+     "sfx": "splash",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "trash",
+   "mood": "mystery",
+   "hi": "और दिमाग? उसे बेकार समझकर फेंक दिया जाता!",
+   "en": "Aur dimaag? Use *BEKAAR samajhkar *PHENK diya jaata!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "phenk",
+     "sfx": "crash",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "id": "cut",
+   "mood": "tense",
+   "hi": "फिर पेट के बाईं तरफ एक चीरा लगाकर, अंदर के अंग निकाले जाते।",
+   "en": "Phir pet ke *BAAYI taraf ek *CHEERA lagakar, andar ke *ANG nikale jaate.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "cheera",
+     "sfx": "hit",
+     "gain": 0.6
+    },
+    {
+     "at": "ang",
+     "sfx": "pop",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "jars",
+   "mood": "mystery",
+   "hi": "फेफड़े, लिवर, पेट और आँतें, चार अलग अलग जारों में रखे जाते।",
+   "en": "*PHEPHDE, *LIVER, pet aur *AANTEIN, chaar alag alag jaaron mein rakhe jaate.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "phephde",
+     "sfx": "pop",
+     "gain": 0.55
+    },
+    {
+     "at": "liver",
+     "sfx": "pop",
+     "gain": 0.55
+    },
+    {
+     "at": "aantein",
+     "sfx": "pop",
+     "gain": 0.55
+    },
+    {
+     "at": "jaaron",
+     "sfx": "chime",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "heart",
+   "mood": "royal",
+   "hi": "पर दिल शरीर में ही छोड़ा जाता, क्योंकि माना जाता था, परलोक में उसी का हिसाब होगा।",
+   "en": "Par *DIL shareer mein hi chhoda jaata, kyunki maana jaata tha, parlok mein usi ka *HISAAB hoga.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "heartbeat",
+     "gain": 0.55
+    },
+    {
+     "at": "hisaab",
+     "sfx": "bell",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "salt",
+   "mood": "tense",
+   "hi": "फिर आपको चालीस दिन तक, नेट्रॉन नमक में दबाकर सुखाया जाता।",
+   "en": "Phir aapko *CHAALIS din tak, *NATRON namak mein dabakar sukhaya jaata.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "chaalis",
+     "sfx": "stamp",
+     "gain": 0.6
+    },
+    {
+     "at": "natron",
+     "sfx": "rumble",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "id": "wrap",
+   "mood": "calm",
+   "hi": "फिर सैकड़ों मीटर कपड़े की पट्टियों में, ताबीज़ों के साथ लपेटा जाता।",
+   "en": "Phir *SAIKDON meter kapde ki pattiyon mein, *TAAVEEZON ke saath lapeta jaata.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "saikdon",
+     "sfx": "whoosh",
+     "gain": 0.45
+    },
+    {
+     "at": "taaveezon",
+     "sfx": "shimmer",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "days",
+   "mood": "royal",
+   "hi": "पूरी प्रक्रिया में लगते सत्तर दिन!",
+   "en": "Poori prakriya mein lagte *SATTAR din!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "sattar",
+     "sfx": "stamp",
+     "gain": 0.75
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "mood": "climax",
+   "hi": "पर सदियों बाद, यूरोप में लोग ममी का पाउडर, दवा समझकर खाते थे!",
+   "en": "Par sadiyon baad, *EUROPE mein log *MUMMY ka *POWDER, dawa samajhkar khaate the!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "riser",
+     "gain": 0.45
+    },
+    {
+     "at": "mummy",
+     "sfx": "hit",
+     "gain": 0.7
+    },
+    {
+     "at": "powder",
+     "sfx": "glitch",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "mood": "tense",
+   "hi": "आप ममी बनना चाहोगे, या नहीं? कमेंट में बताओ, और ऐसे ही रहस्यों के लिए इतिहास के भूत को सब्सक्राइब करो!",
+   "en": "Aap *MUMMY banna chahoge, ya *NAHI? Comment mein batao, aur aise hi rahasyon ke liye *ITIHAAS *KE *BHOOT ko *SUBSCRIBE karo!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "heartbeat",
+     "gain": 0.45
+    },
+    {
+     "at": "mummy",
+     "sfx": "pop",
+     "gain": 0.45
+    },
+    {
+     "at": "comment",
+     "sfx": "pop",
+     "gain": 0.6
+    },
+    {
+     "at": "itihaas",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.5
+    },
+    {
+     "at": "subscribe",
+     "sfx": "pop",
+     "off": 0.13,
+     "gain": 0.8
+    },
+    {
+     "at": "subscribe",
+     "sfx": "ding",
+     "off": 0.27,
+     "gain": 0.7
+    }
+   ]
+  }
+ ]
+}

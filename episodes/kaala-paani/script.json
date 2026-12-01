@@ -1,0 +1,269 @@
+{
+ "id": "kaala-paani",
+ "style": "3d",
+ "voice": "hi-IN-MadhurNeural",
+ "pitch": "-2Hz",
+ "notes": "Facts: After 1857 the British set up a penal settlement in the Andaman Islands ('Kala Pani'). Cellular Jail, Port Blair, built 1896-1906: seven three-storey wings radiating from a central watchtower, about 693-698 solitary cells, designed so prisoners could not communicate. Prisoners were sent by ship across 1,000+ km of sea. Hard labour included the kolhu (oil mill), with daily targets reported as about 30 pounds of coconut oil (or 10 pounds of mustard oil); punishments included flogging, fetters and reduced food. Prisoners included V.D. Savarkar and Batukeshwar Dutt. Prisoners held hunger strikes (1933), and some died. Today it is a National Memorial with a daily light-and-sound show.",
+ "scenes": [
+  {
+   "id": "hook",
+   "mood": "tense",
+   "hi": "अगर आपको 1910 में काला पानी की सज़ा मिलती, तो आपको बैल की तरह कोल्हू में जोत दिया जाता!",
+   "en": "Agar aapko *1910 mein *KAALA *PAANI ki saza milti, to aapko *BAIL ki tarah *KOLHU mein jot diya jaata!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "boom",
+     "gain": 0.65
+    },
+    {
+     "at": "kaala",
+     "sfx": "hit",
+     "gain": 0.7
+    },
+    {
+     "at": "kolhu",
+     "sfx": "rumble",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "ship",
+   "mood": "tense",
+   "hi": "पहले आपको जहाज़ में ठूँसकर, हज़ार किलोमीटर से ज़्यादा दूर, अंडमान भेजा जाता।",
+   "en": "Pehle aapko *JAHAAZ mein thoonskar, hazaar kilometer se zyada door, *ANDAMAN bheja jaata.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "splash",
+     "gain": 0.5
+    },
+    {
+     "at": "jahaaz",
+     "sfx": "creak",
+     "gain": 0.55
+    },
+    {
+     "at": "andaman",
+     "sfx": "whoosh",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "name",
+   "mood": "mystery",
+   "hi": "इसीलिए कहते थे काला पानी, यानी घर लौटने की उम्मीद खत्म।",
+   "en": "Isiliye kehte the *KAALA *PAANI, yaani ghar lautne ki *UMMEED khatm.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "ummeed",
+     "sfx": "shimmer_dark",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "jail",
+   "mood": "tense",
+   "hi": "वहाँ था सेल्युलर जेल: सात हिस्से, और करीब सात सौ अकेली कोठरियाँ।",
+   "en": "Wahan tha *CELLULAR jail: *SAAT hisse, aur kareeb *SAAT *SAU akeli kothriyan.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "cellular",
+     "sfx": "stamp",
+     "gain": 0.6
+    },
+    {
+     "at": "sau",
+     "sfx": "hit",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "cell",
+   "mood": "creepy",
+   "hi": "कोठरियाँ ऐसी बनाई गईं, कि कोई कैदी किसी से बात न कर सके।",
+   "en": "Kothriyan aisi banayi gayi, ki koi kaidi kisi se *BAAT na kar sake.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "creak",
+     "gain": 0.55
+    },
+    {
+     "at": "baat",
+     "sfx": "hit",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "kolhu",
+   "mood": "climax",
+   "hi": "दिन भर आपको कोल्हू घुमाकर, रोज़ करीब तीस पाउंड नारियल का तेल निकालना पड़ता!",
+   "en": "Din bhar aapko kolhu ghumakar, roz kareeb *TEES *POUND naariyal ka *TEL nikalna padta!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "rumble",
+     "gain": 0.5
+    },
+    {
+     "at": "tees",
+     "sfx": "stamp",
+     "gain": 0.65
+    },
+    {
+     "at": "tel",
+     "sfx": "splash",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "id": "punish",
+   "mood": "tense",
+   "hi": "टारगेट पूरा नहीं हुआ? तो कोड़े, बेड़ियाँ, और कम खाना!",
+   "en": "*TARGET poora nahi hua? To *KODE, *BEDIYAN, aur kam khaana!",
+   "sfx": [
+    {
+     "at": "target",
+     "sfx": "tick",
+     "gain": 0.5
+    },
+    {
+     "at": "kode",
+     "sfx": "hit",
+     "gain": 0.85
+    },
+    {
+     "at": "bediyan",
+     "sfx": "crash",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "id": "names",
+   "mood": "royal",
+   "hi": "यहाँ वीर सावरकर और बटुकेश्वर दत्त जैसे क्रांतिकारी कैद रहे।",
+   "en": "Yahan Veer *SAVARKAR aur *BATUKESHWAR Dutt jaise *KRANTIKAARI kaid rahe.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "savarkar",
+     "sfx": "bell",
+     "gain": 0.45
+    },
+    {
+     "at": "krantikaari",
+     "sfx": "fanfare",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "strike",
+   "mood": "sad",
+   "hi": "कई कैदियों ने भूख हड़ताल की, और कुछ ने जान तक गँवा दी।",
+   "en": "Kai kaidiyon ne *BHOOKH *HADTAAL ki, aur kuch ne *JAAN tak ganwa di.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "heartbeat",
+     "gain": 0.5
+    },
+    {
+     "at": "jaan",
+     "sfx": "bell",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "today",
+   "mood": "royal",
+   "hi": "आज ये जेल राष्ट्रीय स्मारक है, जहाँ रोज़ शाम उनकी कहानी सुनाई जाती है।",
+   "en": "Aaj ye jail *RASHTRIYA *SMAARAK hai, jahan roz shaam unki kahani sunaai jaati hai.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "rashtriya",
+     "sfx": "fanfare",
+     "gain": 0.45
+    },
+    {
+     "at": "kahani",
+     "sfx": "chime",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "mood": "tense",
+   "hi": "आप कितने दिन टिक पाते? कमेंट में बताओ, और ऐसे ही रहस्यों के लिए इतिहास के भूत को सब्सक्राइब करो!",
+   "en": "Aap *KITNE din *TIK paate? Comment mein batao, aur aise hi rahasyon ke liye *ITIHAAS *KE *BHOOT ko *SUBSCRIBE karo!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "heartbeat",
+     "gain": 0.45
+    },
+    {
+     "at": "tik",
+     "sfx": "pop",
+     "gain": 0.45
+    },
+    {
+     "at": "comment",
+     "sfx": "pop",
+     "gain": 0.6
+    },
+    {
+     "at": "itihaas",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.5
+    },
+    {
+     "at": "subscribe",
+     "sfx": "pop",
+     "off": 0.13,
+     "gain": 0.8
+    },
+    {
+     "at": "subscribe",
+     "sfx": "ding",
+     "off": 0.27,
+     "gain": 0.7
+    }
+   ]
+  }
+ ]
+}

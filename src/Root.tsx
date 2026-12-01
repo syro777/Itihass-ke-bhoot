@@ -31,6 +31,8 @@ import { Malcha, malchaFrames } from "./episodes/malcha-mahal/Malcha";
 import { BrownLady, brownLadyFrames } from "./episodes/brown-lady/BrownLady";
 import { Dwarka, dwarkaFrames } from "./episodes/dwarka/Dwarka";
 import { Poveglia, povegliaFrames } from "./episodes/poveglia/Poveglia";
+import { Mummy, mummyFrames } from "./episodes/mummy-pharaoh/Mummy";
+import { KaalaPaani, kaalaPaaniFrames } from "./episodes/kaala-paani/KaalaPaani";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -63,6 +65,8 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="BrownLady" component={BrownLady} durationInFrames={brownLadyFrames} fps={FPS} width={W} height={H} />
       <Composition id="Dwarka" component={Dwarka} durationInFrames={dwarkaFrames} fps={FPS} width={W} height={H} />
       <Composition id="Poveglia" component={Poveglia} durationInFrames={povegliaFrames} fps={FPS} width={W} height={H} />
+      <Composition id="Mummy" component={Mummy} durationInFrames={mummyFrames} fps={FPS} width={W} height={H} />
+      <Composition id="KaalaPaani" component={KaalaPaani} durationInFrames={kaalaPaaniFrames} fps={FPS} width={W} height={H} />
       <Composition id="Bhootiya5" component={Bhootiya5} durationInFrames={bhootiya5Frames} fps={FPS} width={1920} height={1080} />
       <Still id="Bhootiya5Thumb" component={Bhootiya5Thumb} width={1280} height={720} />
       <Still id="LogoAvatar" component={LogoAvatar} width={800} height={800} />
