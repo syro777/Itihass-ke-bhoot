@@ -1,0 +1,253 @@
+{
+ "id": "agrasen-baoli",
+ "style": "3d",
+ "voice": "hi-IN-MadhurNeural",
+ "pitch": "-2Hz",
+ "notes": "Facts: Agrasen ki Baoli (Ugrasen ki Baoli), near Connaught Place, New Delhi; about 60 m long and 15 m wide with about 108 steps; no known historical record of who built it; legend credits Maharaja Agrasen (Mahabharata era); its architecture is generally dated to the 14th century (Tughlaq or Lodi period); ASI-protected monument; films shot there include PK and Sultan (Film Facilitation Office). Haunted reputation and the 'black water that lured people' are folklore with no records.",
+ "scenes": [
+  {
+   "id": "hook",
+   "mood": "creepy",
+   "hi": "दिल्ली के बीचोंबीच एक बावली, जिसकी सीढ़ियाँ अंधेरे में उतरती हैं, और कहते हैं नीचे कोई बुलाता है!",
+   "en": "Delhi ke beechonbeech ek *BAOLI, jiski seedhiyan *ANDHERE mein utarti hain, aur kehte hain neeche koi *BULAATA hai!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "boom",
+     "gain": 0.6
+    },
+    {
+     "at": "start",
+     "sfx": "wind",
+     "gain": 0.35
+    },
+    {
+     "at": "andhere",
+     "sfx": "shimmer_dark",
+     "gain": 0.55
+    },
+    {
+     "at": "bulaata",
+     "sfx": "ghost",
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "id": "place",
+   "mood": "mystery",
+   "hi": "ये है अग्रसेन की बावली, कनॉट प्लेस के पास।",
+   "en": "Ye hai *AGRASEN ki *BAOLI, *CONNAUGHT place ke paas.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "agrasen",
+     "sfx": "bell",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "size",
+   "mood": "mystery",
+   "hi": "साठ मीटर लंबी, पंद्रह मीटर चौड़ी, और करीब 108 सीढ़ियाँ।",
+   "en": "*SAATH meter lambi, *PANDRAH meter chaudi, aur kareeb *108 seedhiyan.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "saath",
+     "sfx": "stamp",
+     "gain": 0.55
+    },
+    {
+     "at": "108",
+     "sfx": "hit",
+     "gain": 0.65
+    }
+   ]
+  },
+  {
+   "id": "who",
+   "mood": "royal",
+   "hi": "किसने बनाई? कोई पक्का रिकॉर्ड नहीं। लोककथा कहती है, महाभारत काल के राजा अग्रसेन ने।",
+   "en": "Kisne banayi? Koi *PAKKA record nahi. Lokkatha kehti hai, *MAHABHARAT kaal ke raja *AGRASEN ne.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "pakka",
+     "sfx": "tick",
+     "gain": 0.5
+    },
+    {
+     "at": "agrasen",
+     "sfx": "fanfare",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "mood": "calm",
+   "hi": "पर इतिहासकार इसकी बनावट को चौदहवीं सदी, यानी तुगलक या लोदी दौर का मानते हैं।",
+   "en": "Par itihaaskaar iski banawat ko *CHAUDAHVI sadi, yaani *TUGHLAQ ya *LODI daur ka maante hain.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "chaudahvi",
+     "sfx": "stamp",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "dark",
+   "mood": "creepy",
+   "hi": "जैसे जैसे आप नीचे उतरते हो, शोर गायब, रोशनी कम, और एक अजीब सन्नाटा!",
+   "en": "Jaise jaise aap neeche utarte ho, *SHOR gaayab, roshni kam, aur ek ajeeb *SANNATA!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "footsteps",
+     "gain": 0.5
+    },
+    {
+     "at": "shor",
+     "sfx": "glitch",
+     "gain": 0.45
+    },
+    {
+     "at": "sannata",
+     "sfx": "heartbeat",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "legend",
+   "mood": "creepy",
+   "hi": "लोककथा है, कभी इसका काला पानी, लोगों को सम्मोहित करके अपनी ओर खींचता था!",
+   "en": "Lokkatha hai, kabhi iska *KAALA *PAANI, logon ko *SAMMOHIT karke apni or kheenchta tha!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "wind",
+     "gain": 0.4
+    },
+    {
+     "at": "kaala",
+     "sfx": "ghost",
+     "gain": 0.6
+    },
+    {
+     "at": "sammohit",
+     "sfx": "shimmer_dark",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "truth",
+   "mood": "mystery",
+   "hi": "पर ऐसी किसी घटना का कोई रिकॉर्ड नहीं मिलता। आज इसका तल ज़्यादातर सूखा रहता है।",
+   "en": "Par aisi kisi ghatna ka koi *RECORD nahi milta. Aaj iska tal zyadatar *SOOKHA rehta hai.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "record",
+     "sfx": "stamp",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "films",
+   "mood": "calm",
+   "hi": "आज ये एएसआई का संरक्षित स्मारक है, और यहाँ पीके और सुल्तान जैसी फिल्में शूट हुईं।",
+   "en": "Aaj ye *ASI ka sanrakshit smaarak hai, aur yahan *PK aur *SULTAN jaisi filmein shoot hui.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "pk",
+     "sfx": "pop",
+     "gain": 0.55
+    },
+    {
+     "at": "sultan",
+     "sfx": "pop",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "mood": "tense",
+   "hi": "रात को अकेले नीचे जाओगे? कमेंट में बताओ, और ऐसे ही रहस्यों के लिए इतिहास के भूत को सब्सक्राइब करो!",
+   "en": "Raat ko akele *NEECHE jaoge? Comment mein batao, aur aise hi rahasyon ke liye *ITIHAAS *KE *BHOOT ko *SUBSCRIBE karo!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "heartbeat",
+     "gain": 0.45
+    },
+    {
+     "at": "neeche",
+     "sfx": "ghost",
+     "gain": 0.45
+    },
+    {
+     "at": "comment",
+     "sfx": "pop",
+     "gain": 0.6
+    },
+    {
+     "at": "itihaas",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.5
+    },
+    {
+     "at": "subscribe",
+     "sfx": "pop",
+     "off": 0.13,
+     "gain": 0.8
+    },
+    {
+     "at": "subscribe",
+     "sfx": "ding",
+     "off": 0.27,
+     "gain": 0.7
+    }
+   ]
+  }
+ ]
+}

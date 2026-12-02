@@ -46,7 +46,8 @@
       "id": "agrasen-baoli",
       "title": "Agrasen ki Baoli, Delhi — kaala paani ki kahani",
       "type": "india-ghost",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-02"
     },
     {
       "id": "shivaji-agra-escape",
@@ -296,6 +297,13 @@
       "type": "india-history",
       "status": "done",
       "date": "2026-12-01"
+    },
+    {
+      "id": "titanic",
+      "title": "Agar aap Titanic par hote — ticket class aur bachne ka chance (Zack-style)",
+      "type": "world-history",
+      "status": "done",
+      "date": "2026-12-02"
     }
   ]
 }

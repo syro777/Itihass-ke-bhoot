@@ -1,0 +1,262 @@
+{
+ "id": "titanic",
+ "style": "3d",
+ "voice": "hi-IN-MadhurNeural",
+ "pitch": "-2Hz",
+ "notes": "Facts: RMS Titanic struck an iceberg at 11:40 pm on 14 April 1912 and sank at 2:20 am on 15 April, breaking in two. About 2,224 people aboard; 20 lifeboats with room for 1,178; many boats launched partly empty. Survival: about 62% of first-class passengers vs about 25% of third class (about 174 of ~710). Water about -2 C (28 F); cold shock and hypothermia killed most of those in the water. More than 1,500 died (estimates 1,490-1,635).",
+ "scenes": [
+  {
+   "id": "hook",
+   "mood": "tense",
+   "hi": "अगर आप 1912 में टाइटैनिक पर होते, तो आपके बचने का चांस, आपकी टिकट तय करती!",
+   "en": "Agar aap *1912 mein *TITANIC par hote, to aapke bachne ka chance, aapki *TICKET tay karti!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "boom",
+     "gain": 0.6
+    },
+    {
+     "at": "titanic",
+     "sfx": "chime",
+     "gain": 0.45
+    },
+    {
+     "at": "ticket",
+     "sfx": "stamp",
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "id": "iceberg",
+   "mood": "tense",
+   "hi": "चौदह अप्रैल, रात ग्यारह बजकर चालीस मिनट, जहाज़ एक हिमखंड से टकराया।",
+   "en": "*CHAUDAH April, raat gyarah bajkar chaalis minute, jahaaz ek *HIMKHAND se *TAKRAAYA.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "wind",
+     "gain": 0.35
+    },
+    {
+     "at": "himkhand",
+     "sfx": "rumble",
+     "gain": 0.6
+    },
+    {
+     "at": "takraaya",
+     "sfx": "crash",
+     "gain": 0.75
+    }
+   ]
+  },
+  {
+   "id": "boats",
+   "mood": "tense",
+   "hi": "जहाज़ पर करीब 2224 लोग थे, पर लाइफबोट्स में जगह सिर्फ 1178 की!",
+   "en": "Jahaaz par kareeb *2224 log the, par lifeboats mein jagah sirf *1178 ki!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "2224",
+     "sfx": "stamp",
+     "gain": 0.6
+    },
+    {
+     "at": "1178",
+     "sfx": "hit",
+     "gain": 0.75
+    }
+   ]
+  },
+  {
+   "id": "first",
+   "mood": "royal",
+   "hi": "अगर आप फर्स्ट क्लास में होते, तो बचने का चांस करीब बासठ प्रतिशत।",
+   "en": "Agar aap *FIRST class mein hote, to bachne ka chance kareeb *62 *PRATISHAT.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "first",
+     "sfx": "chime",
+     "gain": 0.5
+    },
+    {
+     "at": "62",
+     "sfx": "stamp",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "third",
+   "mood": "sad",
+   "hi": "पर थर्ड क्लास में? सिर्फ करीब पच्चीस प्रतिशत! कई तो नीचे के डेक से ऊपर तक पहुँच ही नहीं पाए।",
+   "en": "Par *THIRD class mein? Sirf kareeb *25 *PRATISHAT! Kai to neeche ke deck se upar tak *PAHUNCH hi nahi paaye.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "25",
+     "sfx": "hit",
+     "gain": 0.75
+    },
+    {
+     "at": "pahunch",
+     "sfx": "splash",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "half",
+   "mood": "tense",
+   "hi": "और कई लाइफबोट्स, आधी खाली ही नीचे उतार दी गईं!",
+   "en": "Aur kai lifeboats, *AADHI *KHAALI hi neeche utaar di gayi!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "aadhi",
+     "sfx": "creak",
+     "gain": 0.6
+    },
+    {
+     "at": "khaali",
+     "sfx": "hit",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "sink",
+   "mood": "climax",
+   "hi": "रात दो बजकर बीस मिनट पर, टाइटैनिक दो टुकड़ों में टूटकर डूब गया।",
+   "en": "Raat do bajkar *BEES minute par, Titanic do *TUKDON mein tootkar *DOOB gaya.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "rumble",
+     "gain": 0.6
+    },
+    {
+     "at": "tukdon",
+     "sfx": "crash",
+     "gain": 0.85
+    },
+    {
+     "at": "doob",
+     "sfx": "splash",
+     "gain": 0.8
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "mood": "creepy",
+   "hi": "अब आप माइनस दो डिग्री पानी में हो। ठंड का झटका, साँसें बेकाबू, और कुछ ही मिनटों में शरीर जवाब देने लगता है।",
+   "en": "Ab aap *MINUS *DO degree paani mein ho. Thand ka *JHATKA, saansein bekaaboo, aur kuch hi minuton mein shareer *JAWAAB dene lagta hai.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "splash",
+     "gain": 0.6
+    },
+    {
+     "at": "jhatka",
+     "sfx": "hit",
+     "gain": 0.7
+    },
+    {
+     "at": "start",
+     "sfx": "heartbeat",
+     "gain": 0.5
+    },
+    {
+     "at": "jawaab",
+     "sfx": "shimmer_dark",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "toll",
+   "mood": "sad",
+   "hi": "डेढ़ हज़ार से ज़्यादा लोग वापस नहीं लौटे।",
+   "en": "*DEDH *HAZAAR se zyada log wapas *NAHI laute.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "nahi",
+     "sfx": "bell",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "mood": "tense",
+   "hi": "आप कौन सी टिकट लेते? कमेंट में बताओ, और ऐसे ही रहस्यों के लिए इतिहास के भूत को सब्सक्राइब करो!",
+   "en": "Aap kaun si *TICKET lete? Comment mein batao, aur aise hi rahasyon ke liye *ITIHAAS *KE *BHOOT ko *SUBSCRIBE karo!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "heartbeat",
+     "gain": 0.45
+    },
+    {
+     "at": "ticket",
+     "sfx": "pop",
+     "gain": 0.45
+    },
+    {
+     "at": "comment",
+     "sfx": "pop",
+     "gain": 0.6
+    },
+    {
+     "at": "itihaas",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.5
+    },
+    {
+     "at": "subscribe",
+     "sfx": "pop",
+     "off": 0.13,
+     "gain": 0.8
+    },
+    {
+     "at": "subscribe",
+     "sfx": "ding",
+     "off": 0.27,
+     "gain": 0.7
+    }
+   ]
+  }
+ ]
+}
