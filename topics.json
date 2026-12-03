@@ -304,6 +304,20 @@
       "type": "world-history",
       "status": "done",
       "date": "2026-12-02"
+    },
+    {
+      "id": "north-sentinel",
+      "title": "North Sentinel — Bharat ka wo tapu jahan jaana mana hai (2025 Coke wala American)",
+      "type": "india-history",
+      "status": "done",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "chernobyl-foot",
+      "title": "Agar aap Chernobyl ke Elephant's Foot ke saamne hote (Zack-style)",
+      "type": "world-history",
+      "status": "done",
+      "date": "2026-12-03"
     }
   ]
 }

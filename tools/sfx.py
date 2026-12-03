@@ -410,10 +410,43 @@ def tick(beats=6, gap=0.5):
     return norm(stereo(x, 0.1, 0.2), 0.6)
 
 
+def geiger(dur=2.4, rate0=6, rate1=60):
+    """Geiger counter: sharp random clicks whose rate climbs from rate0 to rate1 per second."""
+    t = tt(dur)
+    rate = rate0 + (rate1 - rate0) * (t / dur) ** 1.5
+    x = np.zeros_like(t)
+    hits = np.flatnonzero(RNG.random(len(t)) < rate / SR)
+    click = filt(noise(int(0.004 * SR)), "highpass", 2500) * np.exp(-np.arange(int(0.004 * SR)) / (0.0007 * SR))
+    for h in hits:
+        e = min(len(t), h + len(click))
+        x[h:e] += click[: e - h] * RNG.uniform(0.6, 1.0)
+    return norm(stereo(x, 0.0, 0.1), 0.6)
+
+
+def rotor(dur=3.0, bpm=780):
+    """Helicopter rotor: low thumping chop with a turbine whine, fading in and out."""
+    t = tt(dur)
+    f = bpm / 60
+    chop = (0.5 + 0.5 * np.cos(2 * np.pi * f * t)) ** 6
+    body = filt(brown(len(t)), "lowpass", 260) * chop * 1.6
+    whine = np.sin(2 * np.pi * 1900 * t) * 0.03 + filt(noise(len(t)), "bandpass", [2500, 5000]) * 0.04
+    env = np.minimum(t / 0.6, 1) * np.minimum((dur - t) / 0.8, 1)
+    return norm(stereo((body + whine) * env, -0.2, 0.4), 0.65)
+
+
+def waves(dur=4.5):
+    """Ocean surf: two slow swells of filtered noise."""
+    t = tt(dur)
+    swell = (np.sin(np.pi * np.clip(t / (dur * 0.55), 0, 1)) ** 2 + 0.8 * np.sin(np.pi * np.clip((t - dur * 0.4) / (dur * 0.6), 0, 1)) ** 2)
+    x = filt(noise(len(t)), "lowpass", 1400) * 0.6 + filt(brown(len(t)), "lowpass", 300) * 0.5
+    return norm(reverb(stereo(x * swell, 0.0, 0.6), 1.2, 0.2), 0.55)
+
+
 LIBRARY = {
     "whoosh": whoosh, "boom": boom, "thunder": thunder, "heartbeat": heartbeat, "bell": bell,
     "chime": chime, "shimmer": shimmer, "shimmer_dark": shimmer_dark, "rumble": rumble,
     "crash": crash, "riser": riser, "stamp": stamp, "hit": hit, "footsteps": footsteps,
     "fanfare": fanfare, "chisel": chisel, "splash": splash, "ghost": ghost, "glitch": glitch,
     "swords": swords, "wind": wind, "creak": creak, "pop": pop, "ding": ding, "fire": fire, "tick": tick,
+    "geiger": geiger, "rotor": rotor, "waves": waves,
 }

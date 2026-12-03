@@ -1,0 +1,292 @@
+{
+ "id": "chernobyl-foot",
+ "style": "3d",
+ "voice": "hi-IN-MadhurNeural",
+ "pitch": "-2Hz",
+ "notes": "Facts: Chernobyl reactor No. 4 exploded during a safety test on 26 April 1986 (1:23 am). The molten core (corium: fuel, sand, concrete, steel) flowed into the rooms below and solidified into the 'Elephant's Foot'. When it was found about eight months later, radiation near it was about 8,000-10,000 roentgen (80-100 Gy) per hour, a 50/50 lethal dose (4.5 Gy) in about five minutes; it has weakened greatly since but is still dangerous. Radiation cannot be seen or smelled. At such doses vomiting starts within hours and organs fail over weeks (acute radiation syndrome). The New Safe Confinement arch was slid over the reactor in November 2016, designed for 100 years. A drone hit its roof in February 2025; in December 2025 the IAEA said it had lost its primary safety functions, including confinement, though no radioactive release was detected and load-bearing structures were not permanently damaged. Repairs are ongoing (2026).",
+ "scenes": [
+  {
+   "id": "hook",
+   "mood": "tense",
+   "hi": "अगर आप 1986 में इस चीज़ के सामने पाँच मिनट खड़े रहते, तो शायद ज़िंदा न बचते!",
+   "en": "Agar aap *1986 mein is *CHEEZ ke saamne *PAANCH minute khade rehte, to shayad *ZINDA na bachte!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "boom",
+     "gain": 0.6
+    },
+    {
+     "at": "start",
+     "sfx": "geiger",
+     "gain": 0.5
+    },
+    {
+     "at": "paanch",
+     "sfx": "tick",
+     "gain": 0.45
+    },
+    {
+     "at": "zinda",
+     "sfx": "hit",
+     "gain": 0.75
+    }
+   ]
+  },
+  {
+   "id": "what",
+   "mood": "mystery",
+   "hi": "ये है एलीफेंट्स फुट, चेरनोबिल का पिघला हुआ परमाणु लावा।",
+   "en": "Ye hai *ELEPHANT'S *FOOT, Chernobyl ka pighla hua *PARMAANU laava.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "elephants",
+     "sfx": "shimmer_dark",
+     "gain": 0.55
+    },
+    {
+     "at": "parmaanu",
+     "sfx": "geiger",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "night",
+   "mood": "tense",
+   "hi": "छब्बीस अप्रैल की रात, रिएक्टर चार एक टेस्ट में फट गया।",
+   "en": "*CHHABBIS April ki raat, reactor *CHAAR ek test mein *PHAT gaya.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "rumble",
+     "gain": 0.5
+    },
+    {
+     "at": "chaar",
+     "sfx": "stamp",
+     "gain": 0.55
+    },
+    {
+     "at": "phat",
+     "sfx": "boom",
+     "gain": 0.9
+    }
+   ]
+  },
+  {
+   "id": "melt",
+   "mood": "climax",
+   "hi": "गर्मी इतनी थी कि रेत, कंक्रीट और यूरेनियम पिघलकर नीचे बह गए।",
+   "en": "Garmi itni thi ki *RET, *CONCRETE aur *URANIUM pighalkar neeche beh gaye.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "fire",
+     "gain": 0.5
+    },
+    {
+     "at": "uranium",
+     "sfx": "rumble",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "shape",
+   "mood": "mystery",
+   "hi": "जमकर ये बना, हाथी के पैर जैसा।",
+   "en": "Jamkar ye bana, *HAATHI ke *PAIR jaisa.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "haathi",
+     "sfx": "stamp",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "invisible",
+   "mood": "creepy",
+   "hi": "रेडिएशन ना दिखता, ना कोई गंध।",
+   "en": "Radiation na *DIKHTA, na koi *GANDH.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "geiger",
+     "gain": 0.55
+    },
+    {
+     "at": "gandh",
+     "sfx": "shimmer_dark",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "mood": "tense",
+   "hi": "पर घंटों में उल्टियाँ, और हफ्तों में शरीर अंदर से टूटने लगता।",
+   "en": "Par *GHANTON mein ultiyaan, aur *HAFTON mein shareer andar se *TOOTNE lagta.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "heartbeat",
+     "gain": 0.5
+    },
+    {
+     "at": "ghanton",
+     "sfx": "hit",
+     "gain": 0.55
+    },
+    {
+     "at": "tootne",
+     "sfx": "crash",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "dome",
+   "mood": "calm",
+   "hi": "फिर 2016 में, इसके ऊपर एक विशाल ढाँचा सरकाया गया, सौ साल के लिए।",
+   "en": "Phir *2016 mein, iske upar ek vishaal *DHAANCHA sarkaaya gaya, *100 saal ke liye.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "dhaancha",
+     "sfx": "creak",
+     "gain": 0.55
+    },
+    {
+     "at": "100",
+     "sfx": "chime",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "drone",
+   "mood": "climax",
+   "hi": "पर 2025 में, एक ड्रोन ने इसकी छत में छेद कर दिया!",
+   "en": "Par *2025 mein, ek *DRONE ne iski chhat mein *CHHED kar diya!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "riser",
+     "gain": 0.4
+    },
+    {
+     "at": "drone",
+     "sfx": "whoosh",
+     "gain": 0.55
+    },
+    {
+     "at": "chhed",
+     "sfx": "boom",
+     "gain": 0.85
+    }
+   ]
+  },
+  {
+   "id": "un",
+   "mood": "tense",
+   "hi": "यूएन एजेंसी ने कहा, इसने रेडिएशन रोकने की ताकत खो दी, मरम्मत जारी है।",
+   "en": "UN agency ne kaha, isne radiation rokne ki *TAAKAT kho di, marammat *JAARI hai.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "taakat",
+     "sfx": "glitch",
+     "gain": 0.5
+    },
+    {
+     "at": "jaari",
+     "sfx": "tick",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "inside",
+   "mood": "creepy",
+   "hi": "और अंदर, आज भी वही एलीफेंट्स फुट पड़ा है!",
+   "en": "Aur andar, aaj bhi wahi *ELEPHANT'S *FOOT pada hai!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "geiger",
+     "gain": 0.55
+    },
+    {
+     "at": "elephants",
+     "sfx": "ghost",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "mood": "tense",
+   "hi": "आप पाँच सेकंड के लिए जाओगे? कमेंट में बताओ, और ऐसे ही रहस्यों के लिए इतिहास के भूत को सब्सक्राइब करो!",
+   "en": "Aap *5 *SECOND ke liye jaoge? Comment mein batao, aur aise hi rahasyon ke liye *ITIHAAS *KE *BHOOT ko *SUBSCRIBE karo!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "heartbeat",
+     "gain": 0.45
+    },
+    {
+     "at": "second",
+     "sfx": "tick",
+     "gain": 0.45
+    },
+    {
+     "at": "comment",
+     "sfx": "pop",
+     "gain": 0.6
+    },
+    {
+     "at": "itihaas",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.5
+    },
+    {
+     "at": "subscribe",
+     "sfx": "pop",
+     "off": 0.13,
+     "gain": 0.8
+    },
+    {
+     "at": "subscribe",
+     "sfx": "ding",
+     "off": 0.27,
+     "gain": 0.7
+    }
+   ]
+  }
+ ]
+}

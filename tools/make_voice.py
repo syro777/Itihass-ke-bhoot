@@ -43,7 +43,7 @@ def clean(word: str) -> str:
     return re.sub(r"[^\w]", "", word.lower().lstrip("*"))
 
 
-async def tts_scene(text, voice, rate, pitch, mp3_path, tries=5):
+async def tts_scene(text, voice, rate, pitch, mp3_path, tries=10):
     """TTS with retries: the free service occasionally returns no audio."""
     for attempt in range(tries):
         try:
@@ -51,7 +51,7 @@ async def tts_scene(text, voice, rate, pitch, mp3_path, tries=5):
         except edge_tts.exceptions.NoAudioReceived:
             if attempt == tries - 1:
                 raise
-            await asyncio.sleep(1.5 * (attempt + 1))
+            await asyncio.sleep(min(12, 1.5 * (attempt + 1)))
 
 
 async def _tts_once(text, voice, rate, pitch, mp3_path):

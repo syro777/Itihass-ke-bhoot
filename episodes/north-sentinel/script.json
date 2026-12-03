@@ -1,0 +1,309 @@
+{
+ "id": "north-sentinel",
+ "style": "3d",
+ "voice": "hi-IN-MadhurNeural",
+ "pitch": "-2Hz",
+ "notes": "Facts: North Sentinel Island (Andaman & Nicobar, India) is home to the Sentinelese, often called the world's most isolated tribe; their language is not understood by outsiders and their population is unknown (estimates ~35-400). The 1956 Andaman and Nicobar (Protection of Aboriginal Tribes) Regulation bans visits. First peaceful contact: 4 Jan 1991, an Anthropological Survey of India team (T.N. Pandit, Madhumala Chattopadhyay) whose coconuts the Sentinelese accepted. After the 2004 tsunami a Coast Guard helicopter checking on them was met with a man aiming an arrow. Two fishermen were killed in 2006 when their boat drifted ashore; US missionary John Allen Chau was killed in 2018 after going illegally. Outsiders' diseases are the main danger: the Great Andamanese fell from thousands (2,000-6,600 c. 1790) to a few dozen (59 in 2020), largely through epidemics. On 29 Mar 2025 a 24-year-old US YouTuber landed briefly and left a can of Diet Coke and a coconut; he was arrested on 31 Mar 2025. India's policy is 'eyes on, hands off'.",
+ "scenes": [
+  {
+   "id": "hook",
+   "mood": "tense",
+   "hi": "भारत का वो टापू, जहाँ जाना मना है! फिर भी एक अमेरिकी, कोक लेकर वहाँ उतर गया!",
+   "en": "Bharat ka wo *TAPU, jahan jaana *MANA hai! Phir bhi ek American, *COKE lekar wahan utar gaya!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "boom",
+     "gain": 0.6
+    },
+    {
+     "at": "start",
+     "sfx": "waves",
+     "gain": 0.4
+    },
+    {
+     "at": "mana",
+     "sfx": "stamp",
+     "gain": 0.7
+    },
+    {
+     "at": "coke",
+     "sfx": "pop",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "island",
+   "mood": "mystery",
+   "hi": "ये है नॉर्थ सेंटिनल, अंडमान में। दुनिया की सबसे अलग-थलग जनजाति का घर।",
+   "en": "Ye hai *NORTH *SENTINEL, Andaman mein. Duniya ki sabse *ALAG-THALAG janjaati ka ghar.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "north",
+     "sfx": "chime",
+     "gain": 0.45
+    },
+    {
+     "at": "alagthalag",
+     "sfx": "shimmer",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "lang",
+   "mood": "mystery",
+   "hi": "इनकी भाषा कोई नहीं समझता।",
+   "en": "Inki *BHASHA koi *NAHI samajhta.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "nahi",
+     "sfx": "hit",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "coconut",
+   "mood": "calm",
+   "hi": "1991 में, उन्होंने पहली बार एक भारतीय टीम से नारियल लिए।",
+   "en": "*1991 mein, unhone pehli baar ek Bharatiya team se *NARIYAL liye.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "waves",
+     "gain": 0.35
+    },
+    {
+     "at": "1991",
+     "sfx": "stamp",
+     "gain": 0.5
+    },
+    {
+     "at": "nariyal",
+     "sfx": "chime",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "tsunami",
+   "mood": "tense",
+   "hi": "पर 2004 की सुनामी के बाद, हाल देखने आए हेलीकॉप्टर पर, तीर तान दिया!",
+   "en": "Par *2004 ki *SUNAMI ke baad, haal dekhne aaye helicopter par, *TEER taan diya!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "rotor",
+     "gain": 0.55
+    },
+    {
+     "at": "sunami",
+     "sfx": "splash",
+     "gain": 0.55
+    },
+    {
+     "at": "teer",
+     "sfx": "hit",
+     "gain": 0.8
+    }
+   ]
+  },
+  {
+   "id": "deaths",
+   "mood": "sad",
+   "hi": "2006 में दो मछुआरे, 2018 में एक मिशनरी, ज़िंदा नहीं लौटे।",
+   "en": "*2006 mein do *MACHHUARE, *2018 mein ek missionary, zinda *NAHI laute.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "2006",
+     "sfx": "stamp",
+     "gain": 0.55
+    },
+    {
+     "at": "2018",
+     "sfx": "stamp",
+     "gain": 0.55
+    },
+    {
+     "at": "nahi",
+     "sfx": "bell",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "mood": "mystery",
+   "hi": "तो जाना बैन क्यों? तीरों की वजह से? नहीं! असली खतरा हम हैं!",
+   "en": "To jaana *BAN kyun? Teeron ki wajah se? *NAHI! Asli khatra *HUM hain!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "heartbeat",
+     "gain": 0.45
+    },
+    {
+     "at": "nahi",
+     "sfx": "glitch",
+     "gain": 0.5
+    },
+    {
+     "at": "hum",
+     "sfx": "boom",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "germs",
+   "mood": "tense",
+   "hi": "हमारा मामूली ज़ुकाम भी, उनके लिए जानलेवा हो सकता है।",
+   "en": "Hamara maamooli *ZUKAAM bhi, unke liye *JAANLEVA ho sakta hai.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "zukaam",
+     "sfx": "shimmer_dark",
+     "gain": 0.55
+    },
+    {
+     "at": "jaanleva",
+     "sfx": "hit",
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "mood": "sad",
+   "hi": "पड़ोस की ग्रेट अंडमानी जनजाति, बीमारियों से, हज़ारों से कुछ दर्जन रह गई।",
+   "en": "Pados ki *GREAT *ANDAMANI janjaati, bimaariyon se, *HAZAARON se kuch *DARJAN reh gayi.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "hazaaron",
+     "sfx": "stamp",
+     "gain": 0.55
+    },
+    {
+     "at": "darjan",
+     "sfx": "bell",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "arrest",
+   "mood": "tense",
+   "hi": "इसलिए वो अमेरिकी, दो दिन बाद गिरफ्तार हुआ।",
+   "en": "Isliye wo American, do din baad *GIRAFTAAR hua.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "giraftaar",
+     "sfx": "stamp",
+     "gain": 0.75
+    }
+   ]
+  },
+  {
+   "id": "rule",
+   "mood": "calm",
+   "hi": "भारत का नियम साफ है: दूर से नज़र, पास नहीं!",
+   "en": "Bharat ka niyam saaf hai: door se *NAZAR, paas *NAHI!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "waves",
+     "gain": 0.35
+    },
+    {
+     "at": "nazar",
+     "sfx": "chime",
+     "gain": 0.5
+    },
+    {
+     "at": "nahi",
+     "sfx": "stamp",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "mood": "tense",
+   "hi": "उन्हें अकेला छोड़ना सही है? कमेंट में बताओ, और ऐसे ही रहस्यों के लिए इतिहास के भूत को सब्सक्राइब करो!",
+   "en": "Unhe *AKELA chhodna sahi hai? Comment mein batao, aur aise hi rahasyon ke liye *ITIHAAS *KE *BHOOT ko *SUBSCRIBE karo!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "heartbeat",
+     "gain": 0.45
+    },
+    {
+     "at": "akela",
+     "sfx": "pop",
+     "gain": 0.45
+    },
+    {
+     "at": "comment",
+     "sfx": "pop",
+     "gain": 0.6
+    },
+    {
+     "at": "itihaas",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.5
+    },
+    {
+     "at": "subscribe",
+     "sfx": "pop",
+     "off": 0.13,
+     "gain": 0.8
+    },
+    {
+     "at": "subscribe",
+     "sfx": "ding",
+     "off": 0.27,
+     "gain": 0.7
+    }
+   ]
+  }
+ ]
+}
