@@ -442,11 +442,27 @@ def waves(dur=4.5):
     return norm(reverb(stereo(x * swell, 0.0, 0.6), 1.2, 0.2), 0.55)
 
 
+def rocket(dur=1.8):
+    """Black-powder war rocket: fizzing launch, roar and crackle, panning left to right."""
+    t = tt(dur)
+    env = np.minimum(1, t / 0.04) * np.exp(-np.maximum(0, t - 0.25) * 2.2)
+    hiss = filt(noise(len(t)), "bandpass", [1800, 8000]) * env
+    roar = filt(brown(len(t)), "lowpass", 500) * env * 0.6
+    whistle = sine_sweep(t, 1400, 500, 1.5) * env * 0.12
+    crack = np.zeros(len(t))
+    idx = RNG.integers(0, int(len(t) * 0.7), 60)
+    crack[idx] = RNG.uniform(0.3, 1.0, 60)
+    crack = filt(crack, "highpass", 2000) * env
+    x = hiss + roar + whistle + crack * 0.6
+    a = (np.linspace(-0.8, 0.8, len(t)) + 1) * np.pi / 4
+    return norm(reverb(np.stack([np.cos(a) * x, np.sin(a) * x]), 1.2, 0.25), 0.75)
+
+
 LIBRARY = {
     "whoosh": whoosh, "boom": boom, "thunder": thunder, "heartbeat": heartbeat, "bell": bell,
     "chime": chime, "shimmer": shimmer, "shimmer_dark": shimmer_dark, "rumble": rumble,
     "crash": crash, "riser": riser, "stamp": stamp, "hit": hit, "footsteps": footsteps,
     "fanfare": fanfare, "chisel": chisel, "splash": splash, "ghost": ghost, "glitch": glitch,
     "swords": swords, "wind": wind, "creak": creak, "pop": pop, "ding": ding, "fire": fire, "tick": tick,
-    "geiger": geiger, "rotor": rotor, "waves": waves,
+    "geiger": geiger, "rotor": rotor, "waves": waves, "rocket": rocket,
 }

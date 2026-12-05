@@ -1,0 +1,298 @@
+{
+ "id": "nalanda",
+ "style": "3d",
+ "voice": "hi-IN-MadhurNeural",
+ "pitch": "-2Hz",
+ "notes": "Facts: Nalanda mahavihara (Bihar) flourished c. 5th-12th century. Xuanzang studied there in the 630s (~1400 years ago). His biographer Huili and later accounts describe a gatekeeper scholar (dvarapandita) who questioned/debated applicants; only two or three in ten were admitted. Xuanzang's account gives about 10,000 monks/students and ~1,500 teachers (archaeologists consider this high). The king remitted the revenues of about 100 villages so students had food, clothing, bedding and medicine free. Subjects included Buddhism, logic (hetuvidya), grammar and medicine. Students came from China, Korea, Tibet and beyond (Yijing records Korean monks). Tibetan tradition names the library Dharmaganja with three buildings, one (Ratnodadhi) nine storeys tall. Around 1200 CE it was sacked; tradition attributes this to Bakhtiyar Khilji's forces (some historians debate the attribution) and says the library burned for months. The ruins became a UNESCO World Heritage Site in 2016; the new Nalanda University campus at Rajgir was inaugurated in June 2024.",
+ "scenes": [
+  {
+   "id": "hook",
+   "mood": "tense",
+   "hi": "अगर आप 1400 साल पहले नालंदा में पढ़ने जाते, तो शायद गेट पर ही फेल हो जाते!",
+   "en": "Agar aap *1400 saal pehle *NALANDA mein padhne jaate, to shayad *GATE par hi fail ho jaate!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "boom",
+     "gain": 0.55
+    },
+    {
+     "at": "start",
+     "sfx": "bell",
+     "gain": 0.4
+    },
+    {
+     "at": "nalanda",
+     "sfx": "shimmer",
+     "gain": 0.45
+    },
+    {
+     "at": "gate",
+     "sfx": "stamp",
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "id": "gate",
+   "mood": "tense",
+   "hi": "गेट पर एक द्वारपंडित आपसे कठिन सवाल पूछता।",
+   "en": "Gate par ek *DWARPANDIT aapse kathin *SAWAAL poochhta.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "creak",
+     "gain": 0.5
+    },
+    {
+     "at": "dwarpandit",
+     "sfx": "chime",
+     "gain": 0.45
+    },
+    {
+     "at": "sawaal",
+     "sfx": "tick",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "id": "odds",
+   "mood": "tense",
+   "hi": "दस में से सिर्फ़ दो या तीन ही अंदर जा पाते।",
+   "en": "*DAS mein se sirf *DO ya *TEEN hi andar ja paate.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "das",
+     "sfx": "stamp",
+     "gain": 0.5
+    },
+    {
+     "at": "teen",
+     "sfx": "hit",
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "id": "inside",
+   "mood": "royal",
+   "hi": "पास हुए? ह्वेनसांग के मुताबिक यहाँ करीब दस हज़ार छात्र थे!",
+   "en": "Paas hue? Xuanzang ke mutabik yahan kareeb *10 *HAZAAR chhatra the!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "fanfare",
+     "gain": 0.45
+    },
+    {
+     "at": "hazaar",
+     "sfx": "shimmer",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "free",
+   "mood": "royal",
+   "hi": "और फ़ीस? ज़ीरो! सौ गाँवों के कर से खाना, कपड़े, कमरा, सब मुफ़्त!",
+   "en": "Aur fees? *ZERO! *100 gaon ke kar se khana, kapde, kamra, sab *MUFT!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "zero",
+     "sfx": "stamp",
+     "gain": 0.6
+    },
+    {
+     "at": "muft",
+     "sfx": "ding",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "study",
+   "mood": "calm",
+   "hi": "पढ़ाई में बुद्ध धर्म, तर्क, व्याकरण और चिकित्सा।",
+   "en": "Padhai mein Buddh dharm, *TARK, vyakaran aur *CHIKITSA.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "tark",
+     "sfx": "pop",
+     "gain": 0.45
+    },
+    {
+     "at": "chikitsa",
+     "sfx": "chime",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "mood": "royal",
+   "hi": "चीन, कोरिया, तिब्बत तक से छात्र आते थे।",
+   "en": "*CHINA, *KOREA, *TIBET tak se chhatra aate the.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "korea",
+     "sfx": "pop",
+     "gain": 0.4
+    },
+    {
+     "at": "tibet",
+     "sfx": "pop",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "id": "library",
+   "mood": "mystery",
+   "hi": "और लाइब्रेरी? परंपरा कहती है, उसकी एक इमारत नौ मंज़िल ऊँची थी!",
+   "en": "Aur library? Parampara kehti hai, uski ek imaarat *NAU manzil oonchi thi!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "riser",
+     "gain": 0.4
+    },
+    {
+     "at": "nau",
+     "sfx": "boom",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "attack",
+   "mood": "climax",
+   "hi": "फिर करीब 1200 में, कहते हैं बख्तियार खिलजी की फ़ौज ने इसे जला दिया।",
+   "en": "Phir kareeb *1200 mein, kehte hain Bakhtiyar *KHILJI ki fauj ne ise *JALA diya.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "swords",
+     "gain": 0.5
+    },
+    {
+     "at": "khilji",
+     "sfx": "hit",
+     "gain": 0.6
+    },
+    {
+     "at": "jala",
+     "sfx": "fire",
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "id": "months",
+   "mood": "sad",
+   "hi": "और किताबें इतनी थीं कि आग महीनों तक जलती रही!",
+   "en": "Aur kitaabein itni thi ki aag *MAHINON tak *JALTI rahi!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "fire",
+     "gain": 0.6
+    },
+    {
+     "at": "mahinon",
+     "sfx": "bell",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "today",
+   "mood": "calm",
+   "hi": "आज इसके खंडहर यूनेस्को धरोहर हैं, और 2024 में नया नालंदा कैंपस खुला।",
+   "en": "Aaj iske khandhar *UNESCO dharohar hain, aur *2024 mein naya Nalanda campus khula.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "unesco",
+     "sfx": "chime",
+     "gain": 0.5
+    },
+    {
+     "at": "2024",
+     "sfx": "shimmer",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "mood": "tense",
+   "hi": "आप द्वारपंडित का सवाल पास कर पाते? कमेंट में बताओ, और ऐसे ही रहस्यों के लिए इतिहास के भूत को सब्सक्राइब करो!",
+   "en": "Aap *DWARPANDIT ka sawaal *PAAS kar paate? Comment mein batao, aur aise hi rahasyon ke liye *ITIHAAS *KE *BHOOT ko *SUBSCRIBE karo!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "heartbeat",
+     "gain": 0.45
+    },
+    {
+     "at": "paas",
+     "sfx": "tick",
+     "gain": 0.45
+    },
+    {
+     "at": "comment",
+     "sfx": "pop",
+     "gain": 0.6
+    },
+    {
+     "at": "itihaas",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.5
+    },
+    {
+     "at": "subscribe",
+     "sfx": "pop",
+     "off": 0.13,
+     "gain": 0.8
+    },
+    {
+     "at": "subscribe",
+     "sfx": "ding",
+     "off": 0.27,
+     "gain": 0.7
+    }
+   ]
+  }
+ ]
+}

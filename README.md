@@ -22,7 +22,7 @@ pip install edge-tts numpy scipy
 6. **Render**: `npx remotion render <CompositionId> out/<id>.mp4 --crf=18`
 
 ## Sound effects available (`tools/sfx.py`)
-ding, whoosh, boom, thunder, heartbeat, bell, chime, shimmer, shimmer_dark, rumble, crash, riser (auto-lengths to the next hit), stamp, hit, footsteps, fanfare (shehnai + nagara), chisel, splash, ghost, glitch, swords, wind, creak, pop, fire, tick, geiger (Geiger counter clicks speeding up), rotor (helicopter), waves (ocean surf)
+ding, whoosh, boom, thunder, heartbeat, bell, chime, shimmer, shimmer_dark, rumble, crash, riser (auto-lengths to the next hit), stamp, hit, footsteps, fanfare (shehnai + nagara), chisel, splash, ghost, glitch, swords, wind, creak, pop, fire, tick, geiger (Geiger counter clicks speeding up), rotor (helicopter), waves (ocean surf), rocket (black-powder war rocket whoosh, panning)
 
 ## Voices
 Channel default (see CLAUDE.md): `hi-IN-MadhurNeural` male, rate +28%, silences trimmed so narration is continuous. Compare voices with `python3 tools/voice_samples.py episodes/<id>/script.json <scene ids>`.

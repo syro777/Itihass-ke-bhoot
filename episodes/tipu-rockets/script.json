@@ -1,0 +1,274 @@
+{
+ "id": "tipu-rockets",
+ "style": "3d",
+ "voice": "hi-IN-MadhurNeural",
+ "pitch": "-2Hz",
+ "notes": "Facts: As a young scientist on a 1963 NASA visit (Wallops Flight Facility), APJ Abdul Kalam saw a painting in the lobby showing Tipu Sultan's army firing rockets at the British (Wings of Fire). Mysorean rockets (Hyder Ali and Tipu Sultan) used iron casings, which allowed more powder and longer range than rockets of the time (often paper or bamboo); some carried sword blades. 10 Sept 1780, Battle of Pollilur: Baillie's British detachment was destroyed; accounts say a rocket set off their ammunition carts. Tipu died fighting at Srirangapatna on 4 May 1799. Captured rockets went to the Royal Arsenal, Woolwich; William Congreve developed the Congreve rocket from them (first demonstrated 1805). Congreve rockets were fired at Fort McHenry (Baltimore) in 1814; Francis Scott Key's 'the rockets' red glare' is in the US national anthem. July 2018: over 1,000 Tipu-era rockets were dug out of an old well at Nagara (Bidanur) fort, Shivamogga, Karnataka.",
+ "scenes": [
+  {
+   "id": "hook",
+   "mood": "tense",
+   "hi": "नासा की दीवार पर एक पेंटिंग, जिसमें भारतीय सेना अंग्रेज़ों पर रॉकेट दाग रही है!",
+   "en": "*NASA ki deewar par ek *PAINTING, jismein Bharatiya sena angrezon par *ROCKET daag rahi hai!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "rocket",
+     "gain": 0.7
+    },
+    {
+     "at": "start",
+     "sfx": "boom",
+     "gain": 0.5
+    },
+    {
+     "at": "painting",
+     "sfx": "stamp",
+     "gain": 0.5
+    },
+    {
+     "at": "rocket",
+     "sfx": "hit",
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "id": "kalam",
+   "mood": "mystery",
+   "hi": "इसे देखकर कलाम हैरान रह गए। ये सेना थी टीपू सुल्तान की!",
+   "en": "Ise dekhkar *KALAM hairaan reh gaye. Ye sena thi *TIPU *SULTAN ki!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "kalam",
+     "sfx": "shimmer",
+     "gain": 0.45
+    },
+    {
+     "at": "tipu",
+     "sfx": "fanfare",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "iron",
+   "mood": "mystery",
+   "hi": "तब रॉकेट अक्सर कागज़ या बाँस के होते थे, मैसूर के लोहे के!",
+   "en": "Tab rocket aksar *KAAGAZ ya baans ke hote the, Mysore ke *LOHE ke!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "kaagaz",
+     "sfx": "pop",
+     "gain": 0.45
+    },
+    {
+     "at": "lohe",
+     "sfx": "chisel",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "range",
+   "mood": "climax",
+   "hi": "इसलिए वो दूर तक जाते, और कुछ पर तलवार बँधी होती!",
+   "en": "Isliye wo *DOOR tak jaate, aur kuch par *TALWAR bandhi hoti!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "rocket",
+     "gain": 0.6
+    },
+    {
+     "at": "talwar",
+     "sfx": "swords",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "pollilur",
+   "mood": "climax",
+   "hi": "1780, पोल्लिलूर। कहते हैं एक रॉकेट अंग्रेज़ों की बारूद गाड़ी पर गिरा, और धमाका!",
+   "en": "*1780, Pollilur. Kehte hain ek rocket angrezon ki *BAAROOD gaadi par gira, aur *DHAMAKA!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "rumble",
+     "gain": 0.45
+    },
+    {
+     "at": "rocket",
+     "sfx": "rocket",
+     "gain": 0.6
+    },
+    {
+     "at": "dhamaka",
+     "sfx": "boom",
+     "gain": 0.95
+    }
+   ]
+  },
+  {
+   "id": "defeat",
+   "mood": "tense",
+   "hi": "अंग्रेज़ों की वो टुकड़ी बुरी तरह हार गई।",
+   "en": "Angrezon ki wo tukdi buri tarah *HAAR gayi.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "crash",
+     "gain": 0.4
+    },
+    {
+     "at": "haar",
+     "sfx": "stamp",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "death",
+   "mood": "sad",
+   "hi": "पर 1799 में टीपू लड़ते हुए मारे गए।",
+   "en": "Par *1799 mein *TIPU ladte hue maare gaye.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "swords",
+     "gain": 0.45
+    },
+    {
+     "at": "1799",
+     "sfx": "bell",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "woolwich",
+   "mood": "mystery",
+   "hi": "अंग्रेज़ उनके रॉकेट इंग्लैंड ले गए, और उनसे सीखकर कॉन्ग्रीव रॉकेट बना।",
+   "en": "Angrez unke rocket *ENGLAND le gaye, aur unse seekhkar *CONGREVE rocket bana.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "england",
+     "sfx": "waves",
+     "gain": 0.4
+    },
+    {
+     "at": "congreve",
+     "sfx": "chisel",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "america",
+   "mood": "climax",
+   "hi": "ये रॉकेट 1814 में अमेरिका पर चले, और उनके राष्ट्रगान में पहुँच गए!",
+   "en": "Ye rocket *1814 mein *AMERICA par chale, aur unke *RASHTRAGAAN mein pahunch gaye!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "rocket",
+     "gain": 0.6
+    },
+    {
+     "at": "america",
+     "sfx": "boom",
+     "gain": 0.6
+    },
+    {
+     "at": "rashtragaan",
+     "sfx": "fanfare",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "well",
+   "mood": "mystery",
+   "hi": "और 2018 में कर्नाटक के एक कुएँ से हज़ार से ज़्यादा रॉकेट निकले!",
+   "en": "Aur *2018 mein Karnataka ke ek *KUEN se *HAZAAR se zyada rocket nikle!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "kuen",
+     "sfx": "splash",
+     "gain": 0.45
+    },
+    {
+     "at": "hazaar",
+     "sfx": "hit",
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "mood": "tense",
+   "hi": "क्या आपको ये पहले पता था? कमेंट में बताओ, और ऐसे ही रहस्यों के लिए इतिहास के भूत को सब्सक्राइब करो!",
+   "en": "Kya aapko ye pehle *PATA tha? Comment mein batao, aur aise hi rahasyon ke liye *ITIHAAS *KE *BHOOT ko *SUBSCRIBE karo!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "heartbeat",
+     "gain": 0.45
+    },
+    {
+     "at": "pata",
+     "sfx": "tick",
+     "gain": 0.45
+    },
+    {
+     "at": "comment",
+     "sfx": "pop",
+     "gain": 0.6
+    },
+    {
+     "at": "itihaas",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.5
+    },
+    {
+     "at": "subscribe",
+     "sfx": "pop",
+     "off": 0.13,
+     "gain": 0.8
+    },
+    {
+     "at": "subscribe",
+     "sfx": "ding",
+     "off": 0.27,
+     "gain": 0.7
+    }
+   ]
+  }
+ ]
+}

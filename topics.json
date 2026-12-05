@@ -26,7 +26,8 @@
       "id": "nalanda",
       "title": "Nalanda — jab library mahino tak jalti rahi",
       "type": "india-history",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-05"
     },
     {
       "id": "island-of-dolls",
@@ -146,7 +147,8 @@
       "id": "tipu-rockets",
       "title": "Tipu Sultan ke rocket — jinse angrez bhi dar gaye",
       "type": "india-history",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-05"
     },
     {
       "id": "flannan-isles",
