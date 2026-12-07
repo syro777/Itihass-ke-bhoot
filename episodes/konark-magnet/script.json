@@ -1,0 +1,310 @@
+{
+ "id": "konark-magnet",
+ "style": "3d",
+ "voice": "hi-IN-MadhurNeural",
+ "pitch": "-2Hz",
+ "notes": "Facts: The Konark Sun Temple (Odisha) was built around 1250 CE under Eastern Ganga king Narasimhadeva I, as a giant stone chariot of the sun god Surya with 24 carved wheels pulled by seven horses; some wheels can be used as sundials. It stood near the coast; European sailors called it the 'Black Pagoda' and used it as a landmark. LEGEND: a huge lodestone (magnet) on top of the tower disturbed ships' compasses / pulled ships ashore, and its removal (by sailors, in most versions) destabilised the temple; there is no evidence for this. The main tower (deul) has collapsed (complete collapse often dated to the 19th century; the cause is still debated). Between 1901 and 1903 the British filled the surviving audience hall (jagamohana) with sand and sealed it to stop it collapsing; in Sept 2022 the ASI began removing the sand (work ongoing). UNESCO World Heritage Site since 1984. A Konark wheel motif is on the back of India's 10-rupee note (2018 series).",
+ "scenes": [
+  {
+   "id": "hook",
+   "mood": "mystery",
+   "hi": "अगर आप तेरहवीं सदी में कोणार्क के पास जहाज़ चलाते, तो कहते हैं आपका कम्पास पागल हो जाता!",
+   "en": "Agar aap terahvi sadi mein *KONARK ke paas *JAHAZ chalate, to kehte hain aapka *COMPASS pagal ho jaata!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "waves",
+     "gain": 0.55
+    },
+    {
+     "at": "start",
+     "sfx": "boom",
+     "gain": 0.45
+    },
+    {
+     "at": "jahaz",
+     "sfx": "creak",
+     "gain": 0.4
+    },
+    {
+     "at": "pagal",
+     "sfx": "glitch",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "rath",
+   "mood": "royal",
+   "hi": "किनारे पर खड़ा था सूर्य का पत्थर का रथ, जिसे करीब 1250 में बनाया गया।",
+   "en": "Kinare par khada tha *SURYA ka patthar ka *RATH, jise kareeb *1250 mein banaya gaya.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "surya",
+     "sfx": "fanfare",
+     "gain": 0.5
+    },
+    {
+     "at": "rath",
+     "sfx": "stamp",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "wheels",
+   "mood": "royal",
+   "hi": "चौबीस पहिए, सात घोड़े!",
+   "en": "*24 pahiye, *7 ghode!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "24",
+     "sfx": "pop",
+     "gain": 0.55
+    },
+    {
+     "at": "7",
+     "sfx": "pop",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "sundial",
+   "mood": "calm",
+   "hi": "कुछ पहिए आज भी घड़ी का काम करते हैं!",
+   "en": "Kuch pahiye aaj bhi *GHADI ka kaam karte hain!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "ghadi",
+     "sfx": "tick",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "magnet",
+   "mood": "mystery",
+   "hi": "कहते हैं शिखर पर एक विशाल चुंबक था, जो जहाज़ों के कम्पास बिगाड़ देता था।",
+   "en": "Kehte hain shikhar par ek vishaal *CHUMBAK tha, jo jahazon ke *COMPASS bigaad deta tha.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "chumbak",
+     "sfx": "shimmer_dark",
+     "gain": 0.6
+    },
+    {
+     "at": "compass",
+     "sfx": "glitch",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "pagoda",
+   "mood": "tense",
+   "hi": "यूरोप के नाविक इसे ब्लैक पैगोडा कहते थे।",
+   "en": "Europe ke naavik ise *BLACK *PAGODA kehte the.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "thunder",
+     "gain": 0.4
+    },
+    {
+     "at": "start",
+     "sfx": "waves",
+     "gain": 0.4
+    },
+    {
+     "at": "pagoda",
+     "sfx": "hit",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "removed",
+   "mood": "tense",
+   "hi": "कहानी है, चुंबक निकाला गया, और मंदिर का संतुलन बिगड़ गया!",
+   "en": "Kahani hai, chumbak *NIKALA gaya, aur mandir ka *SANTULAN bigad gaya!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "rumble",
+     "gain": 0.45
+    },
+    {
+     "at": "nikala",
+     "sfx": "pop",
+     "gain": 0.45
+    },
+    {
+     "at": "santulan",
+     "sfx": "crash",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "truth",
+   "mood": "mystery",
+   "hi": "सच? मुख्य शिखर गिर चुका है, और वजह आज भी रहस्य है।",
+   "en": "*SACH? Mukhya shikhar *GIR chuka hai, aur wajah aaj bhi *RAHASYA hai.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "gir",
+     "sfx": "crash",
+     "gain": 0.6
+    },
+    {
+     "at": "rahasya",
+     "sfx": "shimmer",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "sand",
+   "mood": "tense",
+   "hi": "1903 में अंग्रेज़ों ने बचे हुए हिस्से को रेत से भरकर बंद कर दिया!",
+   "en": "*1903 mein angrezon ne bache hue hisse ko *RET se bharkar *BAND kar diya!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "rumble",
+     "gain": 0.35
+    },
+    {
+     "at": "ret",
+     "sfx": "wind",
+     "gain": 0.45
+    },
+    {
+     "at": "band",
+     "sfx": "stamp",
+     "gain": 0.65
+    }
+   ]
+  },
+  {
+   "id": "now",
+   "mood": "calm",
+   "hi": "2022 में, 119 साल बाद, रेत निकालना शुरू हुआ।",
+   "en": "*2022 mein, *119 saal baad, ret nikalna shuru hua.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "2022",
+     "sfx": "chime",
+     "gain": 0.5
+    },
+    {
+     "at": "ret",
+     "sfx": "chisel",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "note",
+   "mood": "royal",
+   "hi": "और हाँ, इसका एक पहिया आपकी जेब में भी है: दस रुपये के नोट पर!",
+   "en": "Aur haan, iska ek pahiya aapki *JEB mein bhi hai: *10 rupaye ke *NOTE par!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "jeb",
+     "sfx": "pop",
+     "gain": 0.5
+    },
+    {
+     "at": "note",
+     "sfx": "ding",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "mood": "tense",
+   "hi": "चुंबक सच था या कहानी? कमेंट में बताओ, और ऐसे ही रहस्यों के लिए इतिहास के भूत को सब्सक्राइब करो!",
+   "en": "*CHUMBAK sach tha ya *KAHANI? Comment mein batao, aur aise hi rahasyon ke liye *ITIHAAS *KE *BHOOT ko *SUBSCRIBE karo!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "heartbeat",
+     "gain": 0.45
+    },
+    {
+     "at": "chumbak",
+     "sfx": "tick",
+     "gain": 0.45
+    },
+    {
+     "at": "comment",
+     "sfx": "pop",
+     "gain": 0.6
+    },
+    {
+     "at": "itihaas",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.5
+    },
+    {
+     "at": "subscribe",
+     "sfx": "pop",
+     "off": 0.13,
+     "gain": 0.8
+    },
+    {
+     "at": "subscribe",
+     "sfx": "ding",
+     "off": 0.27,
+     "gain": 0.7
+    }
+   ]
+  }
+ ]
+}

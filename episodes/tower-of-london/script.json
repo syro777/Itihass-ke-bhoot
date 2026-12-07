@@ -1,0 +1,300 @@
+{
+ "id": "tower-of-london",
+ "style": "3d",
+ "voice": "hi-IN-MadhurNeural",
+ "pitch": "-2Hz",
+ "notes": "Facts: Anne Boleyn was the second wife of King Henry VIII (married 1533). Henry wanted a male heir; Anne gave birth to a daughter, the future Elizabeth I (born Sept 1533). In May 1536 she was charged with adultery, incest and treason; most historians regard the charges as false or unproven. She was beheaded inside the Tower of London on 19 May 1536 by a French swordsman (from Saint-Omer, brought via Calais) and buried in the Chapel Royal of St Peter ad Vincula. Henry was betrothed to Jane Seymour the next day and married her on 30 May 1536, eleven days later. LEGEND: her ghost is said to walk the Tower, sometimes carrying her head. LEGEND (popular retelling, details vary): in 1864 a sentry near the Queen's House challenged a white female figure, his bayonet passed through it and he fainted; at his court martial other witnesses (one account names Captain J. D. Dundas) said they had seen the figure, and he was cleared. Elizabeth I reigned 1558-1603, about 44 years.",
+ "scenes": [
+  {
+   "id": "hook",
+   "mood": "creepy",
+   "hi": "लंदन का एक किला, जहाँ कहते हैं एक रानी आज भी बिना सिर के घूमती है!",
+   "en": "*LONDON ka ek *QILA, jahan kehte hain ek *RANI aaj bhi bina *SIR ke ghoomti hai!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "thunder",
+     "gain": 0.6
+    },
+    {
+     "at": "start",
+     "sfx": "wind",
+     "gain": 0.35
+    },
+    {
+     "at": "rani",
+     "sfx": "ghost",
+     "gain": 0.55
+    },
+    {
+     "at": "sir",
+     "sfx": "hit",
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "id": "queen",
+   "mood": "royal",
+   "hi": "ये थीं ऐन बोलिन, राजा हेनरी आठवें की दूसरी पत्नी।",
+   "en": "Ye thi *ANNE *BOLEYN, raja *HENRY Aathve ki doosri patni.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "anne",
+     "sfx": "chime",
+     "gain": 0.45
+    },
+    {
+     "at": "henry",
+     "sfx": "fanfare",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "id": "daughter",
+   "mood": "sad",
+   "hi": "राजा को बेटा चाहिए था, पर हुई बेटी।",
+   "en": "Raja ko *BETA chahiye tha, par hui *BETI.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "beta",
+     "sfx": "pop",
+     "gain": 0.45
+    },
+    {
+     "at": "beti",
+     "sfx": "bell",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "charge",
+   "mood": "tense",
+   "hi": "फिर ऐन पर ग़द्दारी के इल्ज़ाम लगे, जो शायद झूठे थे।",
+   "en": "Phir Anne par *GADDARI ke ilzaam lage, jo shayad *JHOOTHE the.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "gaddari",
+     "sfx": "stamp",
+     "gain": 0.6
+    },
+    {
+     "at": "jhoothe",
+     "sfx": "hit",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "execution",
+   "mood": "tense",
+   "hi": "1536 में, टावर ऑफ़ लंदन में उनका सिर काट दिया गया।",
+   "en": "*1536 mein, Tower of London mein unka *SIR kaat diya gaya.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "heartbeat",
+     "gain": 0.45
+    },
+    {
+     "at": "start",
+     "sfx": "bell",
+     "gain": 0.4
+    },
+    {
+     "at": "sir",
+     "sfx": "swords",
+     "gain": 0.5
+    },
+    {
+     "at": "sir",
+     "sfx": "boom",
+     "off": 0.12,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "eleven",
+   "mood": "tense",
+   "hi": "और ग्यारह दिन बाद, राजा ने नई शादी कर ली!",
+   "en": "Aur *GYARAH din baad, raja ne nayi *SHAADI kar li!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "gyarah",
+     "sfx": "tick",
+     "gain": 0.45
+    },
+    {
+     "at": "shaadi",
+     "sfx": "bell",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "ghost",
+   "mood": "creepy",
+   "hi": "कहते हैं तब से उनकी आत्मा टावर में भटकती है, कभी सिर हाथ में लिए!",
+   "en": "Kehte hain tab se unki *AATMA Tower mein bhatakti hai, kabhi *SIR haath mein liye!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "wind",
+     "gain": 0.45
+    },
+    {
+     "at": "aatma",
+     "sfx": "ghost",
+     "gain": 0.6
+    },
+    {
+     "at": "sir",
+     "sfx": "shimmer_dark",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "sentry",
+   "mood": "climax",
+   "hi": "किस्सा है, 1864 में एक पहरेदार ने सफ़ेद आकृति पर संगीन चलाई, और वो आरपार निकल गई!",
+   "en": "Kissa hai, *1864 mein ek *PEHREDAAR ne safed aakriti par sangeen chalayi, aur wo *AARPAAR nikal gayi!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "footsteps",
+     "gain": 0.45
+    },
+    {
+     "at": "pehredaar",
+     "sfx": "hit",
+     "gain": 0.5
+    },
+    {
+     "at": "aarpaar",
+     "sfx": "glitch",
+     "gain": 0.6
+    },
+    {
+     "at": "aarpaar",
+     "sfx": "ghost",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "faint",
+   "mood": "creepy",
+   "hi": "वो बेहोश हो गया, कोर्ट मार्शल हुआ, पर दूसरे सिपाहियों ने भी वो आकृति देखी थी!",
+   "en": "Wo *BEHOSH ho gaya, *COURT *MARSHAL hua, par doosre sipahiyon ne bhi wo aakriti *DEKHI thi!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "crash",
+     "gain": 0.35
+    },
+    {
+     "at": "court",
+     "sfx": "stamp",
+     "gain": 0.55
+    },
+    {
+     "at": "dekhi",
+     "sfx": "ghost",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "mood": "royal",
+   "hi": "और ट्विस्ट? जिस रानी का सिर कटा, उसकी बेटी एलिज़ाबेथ ने इंग्लैंड पर 44 साल राज किया!",
+   "en": "Aur *TWIST? Jis rani ka sir kata, uski beti *ELIZABETH ne England par *44 saal raaj kiya!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "riser",
+     "gain": 0.4
+    },
+    {
+     "at": "elizabeth",
+     "sfx": "fanfare",
+     "gain": 0.55
+    },
+    {
+     "at": "44",
+     "sfx": "stamp",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "mood": "tense",
+   "hi": "आप टावर में एक रात बिताओगे? कमेंट में बताओ, और ऐसे ही रहस्यों के लिए इतिहास के भूत को सब्सक्राइब करो!",
+   "en": "Aap Tower mein ek *RAAT bitaoge? Comment mein batao, aur aise hi rahasyon ke liye *ITIHAAS *KE *BHOOT ko *SUBSCRIBE karo!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "heartbeat",
+     "gain": 0.45
+    },
+    {
+     "at": "raat",
+     "sfx": "tick",
+     "gain": 0.45
+    },
+    {
+     "at": "comment",
+     "sfx": "pop",
+     "gain": 0.6
+    },
+    {
+     "at": "itihaas",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.5
+    },
+    {
+     "at": "subscribe",
+     "sfx": "pop",
+     "off": 0.13,
+     "gain": 0.8
+    },
+    {
+     "at": "subscribe",
+     "sfx": "ding",
+     "off": 0.27,
+     "gain": 0.7
+    }
+   ]
+  }
+ ]
+}

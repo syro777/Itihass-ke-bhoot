@@ -61,7 +61,8 @@
       "id": "tower-of-london",
       "title": "Tower of London — Anne Boleyn ka bina sir wala bhoot",
       "type": "world-ghost",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-07"
     },
     {
       "id": "kiradu-temples",
@@ -74,7 +75,8 @@
       "id": "konark-magnet",
       "title": "Konark Surya Mandir — chumbak ka rahasya",
       "type": "india-history",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-07"
     },
     {
       "id": "poveglia",

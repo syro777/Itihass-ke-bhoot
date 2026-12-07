@@ -39,6 +39,8 @@ import { NorthSentinel, northSentinelFrames } from "./episodes/north-sentinel/No
 import { ChernobylFoot, chernobylFootFrames } from "./episodes/chernobyl-foot/ChernobylFoot";
 import { TipuRockets, tipuRocketsFrames } from "./episodes/tipu-rockets/TipuRockets";
 import { Nalanda, nalandaFrames } from "./episodes/nalanda/Nalanda";
+import { TowerOfLondon, towerOfLondonFrames } from "./episodes/tower-of-london/TowerOfLondon";
+import { KonarkMagnet, konarkMagnetFrames } from "./episodes/konark-magnet/KonarkMagnet";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -79,6 +81,8 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ChernobylFoot" component={ChernobylFoot} durationInFrames={chernobylFootFrames} fps={FPS} width={W} height={H} />
       <Composition id="TipuRockets" component={TipuRockets} durationInFrames={tipuRocketsFrames} fps={FPS} width={W} height={H} />
       <Composition id="Nalanda" component={Nalanda} durationInFrames={nalandaFrames} fps={FPS} width={W} height={H} />
+      <Composition id="TowerOfLondon" component={TowerOfLondon} durationInFrames={towerOfLondonFrames} fps={FPS} width={W} height={H} />
+      <Composition id="KonarkMagnet" component={KonarkMagnet} durationInFrames={konarkMagnetFrames} fps={FPS} width={W} height={H} />
       <Composition id="Bhootiya5" component={Bhootiya5} durationInFrames={bhootiya5Frames} fps={FPS} width={1920} height={1080} />
       <Still id="Bhootiya5Thumb" component={Bhootiya5Thumb} width={1280} height={720} />
       <Still id="LogoAvatar" component={LogoAvatar} width={800} height={800} />
