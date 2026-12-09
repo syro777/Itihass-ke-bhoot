@@ -96,7 +96,8 @@
       "id": "dow-hill",
       "title": "Dow Hill, Kurseong — bina sir wala ladka",
       "type": "india-ghost",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-09"
     },
     {
       "id": "kohinoor-curse",
@@ -176,7 +177,8 @@
       "id": "hampi",
       "title": "Hampi — duniya ka sabse ameer shehar jo ek yudh mein khatam ho gaya",
       "type": "india-history",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-09"
     },
     {
       "id": "savoy-hotel-mussoorie",

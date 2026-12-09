@@ -1,0 +1,1359 @@
+{
+ "id": "hampi",
+ "fps": 30,
+ "duration": 50.235,
+ "scenes": [
+  {
+   "id": "hook",
+   "mood": "royal",
+   "start": 0.0,
+   "duration": 5.71,
+   "words": [
+    {
+     "text": "Agar",
+     "key": "agar",
+     "emph": false,
+     "hi": "अगर",
+     "start": 0.03,
+     "end": 0.19
+    },
+    {
+     "text": "aap",
+     "key": "aap",
+     "emph": false,
+     "hi": "आप",
+     "start": 0.25,
+     "end": 0.493
+    },
+    {
+     "text": "1520",
+     "key": "1520",
+     "emph": true,
+     "hi": "1520",
+     "start": 0.553,
+     "end": 2.069
+    },
+    {
+     "text": "mein",
+     "key": "mein",
+     "emph": false,
+     "hi": "में",
+     "start": 2.069,
+     "end": 2.243
+    },
+    {
+     "text": "HAMPI",
+     "key": "hampi",
+     "emph": true,
+     "hi": "हम्पी",
+     "start": 2.243,
+     "end": 2.578
+    },
+    {
+     "text": "jaate,",
+     "key": "jaate",
+     "emph": false,
+     "hi": "जाते",
+     "start": 2.602,
+     "end": 3.007
+    },
+    {
+     "text": "to",
+     "key": "to",
+     "emph": false,
+     "hi": "तो",
+     "start": 3.097,
+     "end": 3.215
+    },
+    {
+     "text": "sadak",
+     "key": "sadak",
+     "emph": false,
+     "hi": "सड़क",
+     "start": 3.215,
+     "end": 3.551
+    },
+    {
+     "text": "par",
+     "key": "par",
+     "emph": false,
+     "hi": "पर",
+     "start": 3.551,
+     "end": 3.747
+    },
+    {
+     "text": "HEERE",
+     "key": "heere",
+     "emph": true,
+     "hi": "हीरे",
+     "start": 3.747,
+     "end": 4.129
+    },
+    {
+     "text": "aur",
+     "key": "aur",
+     "emph": false,
+     "hi": "और",
+     "start": 4.189,
+     "end": 4.363
+    },
+    {
+     "text": "MOTI",
+     "key": "moti",
+     "emph": true,
+     "hi": "मोती",
+     "start": 4.398,
+     "end": 4.768
+    },
+    {
+     "text": "bikte",
+     "key": "bikte",
+     "emph": false,
+     "hi": "बिकते",
+     "start": 4.768,
+     "end": 5.115
+    },
+    {
+     "text": "dekhte!",
+     "key": "dekhte",
+     "emph": false,
+     "hi": "देखते",
+     "start": 5.115,
+     "end": 5.636
+    }
+   ]
+  },
+  {
+   "id": "capital",
+   "mood": "royal",
+   "start": 5.71,
+   "duration": 5.04,
+   "words": [
+    {
+     "text": "Ye",
+     "key": "ye",
+     "emph": false,
+     "hi": "ये",
+     "start": 0.04,
+     "end": 0.202
+    },
+    {
+     "text": "thi",
+     "key": "thi",
+     "emph": false,
+     "hi": "थी",
+     "start": 0.213,
+     "end": 0.445
+    },
+    {
+     "text": "VIJAYANAGARA",
+     "key": "vijayanagara",
+     "emph": true,
+     "hi": "विजयनगर",
+     "start": 0.456,
+     "end": 1.046
+    },
+    {
+     "text": "ki",
+     "key": "ki",
+     "emph": false,
+     "hi": "की",
+     "start": 1.046,
+     "end": 1.185
+    },
+    {
+     "text": "rajdhani,",
+     "key": "rajdhani",
+     "emph": false,
+     "hi": "राजधानी",
+     "start": 1.22,
+     "end": 1.914
+    },
+    {
+     "text": "jiski",
+     "key": "jiski",
+     "emph": false,
+     "hi": "जिसकी",
+     "start": 2.004,
+     "end": 2.363
+    },
+    {
+     "text": "neev",
+     "key": "neev",
+     "emph": false,
+     "hi": "नींव",
+     "start": 2.398,
+     "end": 2.722
+    },
+    {
+     "text": "1336",
+     "key": "1336",
+     "emph": true,
+     "hi": "1336",
+     "start": 2.782,
+     "end": 4.483
+    },
+    {
+     "text": "mein",
+     "key": "mein",
+     "emph": false,
+     "hi": "में",
+     "start": 4.483,
+     "end": 4.622
+    },
+    {
+     "text": "padi.",
+     "key": "padi",
+     "emph": false,
+     "hi": "पड़ी",
+     "start": 4.622,
+     "end": 4.958
+    }
+   ]
+  },
+  {
+   "id": "size",
+   "mood": "climax",
+   "start": 10.75,
+   "duration": 6.36,
+   "words": [
+    {
+     "text": "1500",
+     "key": "1500",
+     "emph": true,
+     "hi": "1500",
+     "start": 0.04,
+     "end": 0.664
+    },
+    {
+     "text": "ke",
+     "key": "ke",
+     "emph": false,
+     "hi": "के",
+     "start": 0.664,
+     "end": 0.815
+    },
+    {
+     "text": "aaspaas,",
+     "key": "aaspaas",
+     "emph": false,
+     "hi": "आसपास",
+     "start": 0.815,
+     "end": 1.382
+    },
+    {
+     "text": "itihaaskaar",
+     "key": "itihaaskaar",
+     "emph": false,
+     "hi": "इतिहासकार",
+     "start": 1.472,
+     "end": 2.143
+    },
+    {
+     "text": "maante",
+     "key": "maante",
+     "emph": false,
+     "hi": "मानते",
+     "start": 2.143,
+     "end": 2.572
+    },
+    {
+     "text": "hain,",
+     "key": "hain",
+     "emph": false,
+     "hi": "हैं",
+     "start": 2.572,
+     "end": 2.861
+    },
+    {
+     "text": "ye",
+     "key": "ye",
+     "emph": false,
+     "hi": "ये",
+     "start": 2.91,
+     "end": 3.099
+    },
+    {
+     "text": "BEIJING",
+     "key": "beijing",
+     "emph": true,
+     "hi": "बीजिंग",
+     "start": 3.099,
+     "end": 3.493
+    },
+    {
+     "text": "ke",
+     "key": "ke",
+     "emph": false,
+     "hi": "के",
+     "start": 3.493,
+     "end": 3.678
+    },
+    {
+     "text": "baad",
+     "key": "baad",
+     "emph": false,
+     "hi": "बाद",
+     "start": 3.678,
+     "end": 3.967
+    },
+    {
+     "text": "duniya",
+     "key": "duniya",
+     "emph": false,
+     "hi": "दुनिया",
+     "start": 4.027,
+     "end": 4.398
+    },
+    {
+     "text": "ka",
+     "key": "ka",
+     "emph": false,
+     "hi": "का",
+     "start": 4.398,
+     "end": 4.571
+    },
+    {
+     "text": "DOOSRA",
+     "key": "doosra",
+     "emph": true,
+     "hi": "दूसरा",
+     "start": 4.571,
+     "end": 5.0
+    },
+    {
+     "text": "sabse",
+     "key": "sabse",
+     "emph": false,
+     "hi": "सबसे",
+     "start": 5.0,
+     "end": 5.405
+    },
+    {
+     "text": "bada",
+     "key": "bada",
+     "emph": false,
+     "hi": "बड़ा",
+     "start": 5.405,
+     "end": 5.682
+    },
+    {
+     "text": "shehar",
+     "key": "shehar",
+     "emph": false,
+     "hi": "शहर",
+     "start": 5.682,
+     "end": 5.972
+    },
+    {
+     "text": "tha!",
+     "key": "tha",
+     "emph": false,
+     "hi": "था",
+     "start": 5.972,
+     "end": 6.261
+    }
+   ]
+  },
+  {
+   "id": "rome",
+   "mood": "royal",
+   "start": 17.11,
+   "duration": 4.08,
+   "words": [
+    {
+     "text": "Portugali",
+     "key": "portugali",
+     "emph": false,
+     "hi": "पुर्तगाली",
+     "start": 0.04,
+     "end": 0.526
+    },
+    {
+     "text": "yatri",
+     "key": "yatri",
+     "emph": false,
+     "hi": "यात्री",
+     "start": 0.526,
+     "end": 0.942
+    },
+    {
+     "text": "DOMINGO",
+     "key": "domingo",
+     "emph": true,
+     "hi": "डोमिंगो",
+     "start": 0.942,
+     "end": 1.428
+    },
+    {
+     "text": "PAES",
+     "key": "paes",
+     "emph": true,
+     "hi": "पेस",
+     "start": 1.428,
+     "end": 1.764
+    },
+    {
+     "text": "ne",
+     "key": "ne",
+     "emph": false,
+     "hi": "ने",
+     "start": 1.764,
+     "end": 1.914
+    },
+    {
+     "text": "likha:",
+     "key": "likha",
+     "emph": false,
+     "hi": "लिखा",
+     "start": 1.949,
+     "end": 2.296
+    },
+    {
+     "text": "ye",
+     "key": "ye",
+     "emph": false,
+     "hi": "ये",
+     "start": 2.386,
+     "end": 2.572
+    },
+    {
+     "text": "shehar",
+     "key": "shehar",
+     "emph": false,
+     "hi": "शहर",
+     "start": 2.572,
+     "end": 2.942
+    },
+    {
+     "text": "ROME",
+     "key": "rome",
+     "emph": true,
+     "hi": "रोम",
+     "start": 2.942,
+     "end": 3.197
+    },
+    {
+     "text": "jitna",
+     "key": "jitna",
+     "emph": false,
+     "hi": "जितना",
+     "start": 3.208,
+     "end": 3.578
+    },
+    {
+     "text": "bada",
+     "key": "bada",
+     "emph": false,
+     "hi": "बड़ा",
+     "start": 3.578,
+     "end": 3.879
+    },
+    {
+     "text": "hai!",
+     "key": "hai",
+     "emph": false,
+     "hi": "है",
+     "start": 3.939,
+     "end": 4.08
+    }
+   ]
+  },
+  {
+   "id": "talikota",
+   "mood": "tense",
+   "start": 21.19,
+   "duration": 3.67,
+   "words": [
+    {
+     "text": "Phir",
+     "key": "phir",
+     "emph": false,
+     "hi": "फिर",
+     "start": 0.04,
+     "end": 0.138
+    },
+    {
+     "text": "aaya",
+     "key": "aaya",
+     "emph": false,
+     "hi": "आया",
+     "start": 0.198,
+     "end": 0.499
+    },
+    {
+     "text": "1565,",
+     "key": "1565",
+     "emph": true,
+     "hi": "1565",
+     "start": 0.559,
+     "end": 2.261
+    },
+    {
+     "text": "TALIKOTA",
+     "key": "talikota",
+     "emph": true,
+     "hi": "तालीकोटा",
+     "start": 2.351,
+     "end": 3.007
+    },
+    {
+     "text": "ki",
+     "key": "ki",
+     "emph": false,
+     "hi": "की",
+     "start": 3.007,
+     "end": 3.169
+    },
+    {
+     "text": "ladai.",
+     "key": "ladai",
+     "emph": false,
+     "hi": "लड़ाई",
+     "start": 3.18,
+     "end": 3.632
+    }
+   ]
+  },
+  {
+   "id": "defeat",
+   "mood": "climax",
+   "start": 24.86,
+   "duration": 3.81,
+   "words": [
+    {
+     "text": "DAKKAN",
+     "key": "dakkan",
+     "emph": true,
+     "hi": "दक्कन",
+     "start": 0.04,
+     "end": 0.377
+    },
+    {
+     "text": "ki",
+     "key": "ki",
+     "emph": false,
+     "hi": "की",
+     "start": 0.423,
+     "end": 0.527
+    },
+    {
+     "text": "saltanaton",
+     "key": "saltanaton",
+     "emph": false,
+     "hi": "सल्तनतों",
+     "start": 0.527,
+     "end": 1.106
+    },
+    {
+     "text": "ne",
+     "key": "ne",
+     "emph": false,
+     "hi": "ने",
+     "start": 1.106,
+     "end": 1.256
+    },
+    {
+     "text": "milkar",
+     "key": "milkar",
+     "emph": false,
+     "hi": "मिलकर",
+     "start": 1.256,
+     "end": 1.673
+    },
+    {
+     "text": "hamla",
+     "key": "hamla",
+     "emph": false,
+     "hi": "हमला",
+     "start": 1.673,
+     "end": 2.032
+    },
+    {
+     "text": "kiya,",
+     "key": "kiya",
+     "emph": false,
+     "hi": "किया",
+     "start": 2.032,
+     "end": 2.367
+    },
+    {
+     "text": "aur",
+     "key": "aur",
+     "emph": false,
+     "hi": "और",
+     "start": 2.457,
+     "end": 2.589
+    },
+    {
+     "text": "Vijayanagara",
+     "key": "vijayanagara",
+     "emph": false,
+     "hi": "विजयनगर",
+     "start": 2.613,
+     "end": 3.191
+    },
+    {
+     "text": "HAAR",
+     "key": "haar",
+     "emph": true,
+     "hi": "हार",
+     "start": 3.191,
+     "end": 3.423
+    },
+    {
+     "text": "gaya.",
+     "key": "gaya",
+     "emph": false,
+     "hi": "गया",
+     "start": 3.423,
+     "end": 3.758
+    }
+   ]
+  },
+  {
+   "id": "loot",
+   "mood": "sad",
+   "start": 28.67,
+   "duration": 2.602,
+   "words": [
+    {
+     "text": "Shehar",
+     "key": "shehar",
+     "emph": false,
+     "hi": "शहर",
+     "start": 0.04,
+     "end": 0.3
+    },
+    {
+     "text": "ko",
+     "key": "ko",
+     "emph": false,
+     "hi": "को",
+     "start": 0.3,
+     "end": 0.462
+    },
+    {
+     "text": "MAHINON",
+     "key": "mahinon",
+     "emph": true,
+     "hi": "महीनों",
+     "start": 0.462,
+     "end": 0.902
+    },
+    {
+     "text": "tak",
+     "key": "tak",
+     "emph": false,
+     "hi": "तक",
+     "start": 0.902,
+     "end": 1.122
+    },
+    {
+     "text": "LOOTA",
+     "key": "loota",
+     "emph": true,
+     "hi": "लूटा",
+     "start": 1.122,
+     "end": 1.527
+    },
+    {
+     "text": "aur",
+     "key": "aur",
+     "emph": false,
+     "hi": "और",
+     "start": 1.587,
+     "end": 1.784
+    },
+    {
+     "text": "jalaya",
+     "key": "jalaya",
+     "emph": false,
+     "hi": "जलाया",
+     "start": 1.784,
+     "end": 2.212
+    },
+    {
+     "text": "gaya.",
+     "key": "gaya",
+     "emph": false,
+     "hi": "गया",
+     "start": 2.212,
+     "end": 2.502
+    }
+   ]
+  },
+  {
+   "id": "ruins",
+   "mood": "sad",
+   "start": 31.272,
+   "duration": 3.233,
+   "words": [
+    {
+     "text": "Aaj",
+     "key": "aaj",
+     "emph": false,
+     "hi": "आज",
+     "start": 0.04,
+     "end": 0.215
+    },
+    {
+     "text": "wo",
+     "key": "wo",
+     "emph": false,
+     "hi": "वो",
+     "start": 0.249,
+     "end": 0.423
+    },
+    {
+     "text": "shehar",
+     "key": "shehar",
+     "emph": false,
+     "hi": "शहर",
+     "start": 0.423,
+     "end": 0.77
+    },
+    {
+     "text": "KHANDHAR",
+     "key": "khandhar",
+     "emph": true,
+     "hi": "खंडहर",
+     "start": 0.782,
+     "end": 1.222
+    },
+    {
+     "text": "hai,",
+     "key": "hai",
+     "emph": false,
+     "hi": "है",
+     "start": 1.222,
+     "end": 1.488
+    },
+    {
+     "text": "aur",
+     "key": "aur",
+     "emph": false,
+     "hi": "और",
+     "start": 1.578,
+     "end": 1.721
+    },
+    {
+     "text": "UNESCO",
+     "key": "unesco",
+     "emph": true,
+     "hi": "यूनेस्को",
+     "start": 1.733,
+     "end": 2.323
+    },
+    {
+     "text": "vishwa",
+     "key": "vishwa",
+     "emph": false,
+     "hi": "विश्व",
+     "start": 2.323,
+     "end": 2.647
+    },
+    {
+     "text": "dharohar.",
+     "key": "dharohar",
+     "emph": false,
+     "hi": "धरोहर",
+     "start": 2.647,
+     "end": 3.133
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "mood": "mystery",
+   "start": 34.505,
+   "duration": 3.15,
+   "words": [
+    {
+     "text": "HEERE",
+     "key": "heere",
+     "emph": true,
+     "hi": "हीरे",
+     "start": 0.04,
+     "end": 0.252
+    },
+    {
+     "text": "lut",
+     "key": "lut",
+     "emph": false,
+     "hi": "लुट",
+     "start": 0.299,
+     "end": 0.507
+    },
+    {
+     "text": "gaye,",
+     "key": "gaye",
+     "emph": false,
+     "hi": "गए",
+     "start": 0.519,
+     "end": 0.82
+    },
+    {
+     "text": "par",
+     "key": "par",
+     "emph": false,
+     "hi": "पर",
+     "start": 0.91,
+     "end": 1.066
+    },
+    {
+     "text": "yahan",
+     "key": "yahan",
+     "emph": false,
+     "hi": "यहाँ",
+     "start": 1.066,
+     "end": 1.402
+    },
+    {
+     "text": "ke",
+     "key": "ke",
+     "emph": false,
+     "hi": "के",
+     "start": 1.402,
+     "end": 1.541
+    },
+    {
+     "text": "PATTHAR",
+     "key": "patthar",
+     "emph": true,
+     "hi": "पत्थर",
+     "start": 1.541,
+     "end": 1.958
+    },
+    {
+     "text": "aaj",
+     "key": "aaj",
+     "emph": false,
+     "hi": "आज",
+     "start": 2.018,
+     "end": 2.295
+    },
+    {
+     "text": "bhi",
+     "key": "bhi",
+     "emph": false,
+     "hi": "भी",
+     "start": 2.295,
+     "end": 2.48
+    },
+    {
+     "text": "GAATE",
+     "key": "gaate",
+     "emph": true,
+     "hi": "गाते",
+     "start": 2.492,
+     "end": 2.851
+    },
+    {
+     "text": "hain!",
+     "key": "hain",
+     "emph": false,
+     "hi": "हैं",
+     "start": 2.874,
+     "end": 3.15
+    }
+   ]
+  },
+  {
+   "id": "pillars",
+   "mood": "calm",
+   "start": 37.655,
+   "duration": 5.09,
+   "words": [
+    {
+     "text": "VITTALA",
+     "key": "vittala",
+     "emph": true,
+     "hi": "विट्ठल",
+     "start": 0.04,
+     "end": 0.41
+    },
+    {
+     "text": "mandir",
+     "key": "mandir",
+     "emph": false,
+     "hi": "मंदिर",
+     "start": 0.41,
+     "end": 0.769
+    },
+    {
+     "text": "ke",
+     "key": "ke",
+     "emph": false,
+     "hi": "के",
+     "start": 0.78,
+     "end": 0.908
+    },
+    {
+     "text": "khambe",
+     "key": "khambe",
+     "emph": false,
+     "hi": "खंभे",
+     "start": 0.942,
+     "end": 1.324
+    },
+    {
+     "text": "thapthapane",
+     "key": "thapthapane",
+     "emph": false,
+     "hi": "थपथपाने",
+     "start": 1.324,
+     "end": 1.949
+    },
+    {
+     "text": "par",
+     "key": "par",
+     "emph": false,
+     "hi": "पर",
+     "start": 1.949,
+     "end": 2.169
+    },
+    {
+     "text": "SANGEET",
+     "key": "sangeet",
+     "emph": true,
+     "hi": "संगीत",
+     "start": 2.181,
+     "end": 2.713
+    },
+    {
+     "text": "ke",
+     "key": "ke",
+     "emph": false,
+     "hi": "के",
+     "start": 2.725,
+     "end": 2.817
+    },
+    {
+     "text": "sur",
+     "key": "sur",
+     "emph": false,
+     "hi": "सुर",
+     "start": 2.817,
+     "end": 3.026
+    },
+    {
+     "text": "dete",
+     "key": "dete",
+     "emph": false,
+     "hi": "देते",
+     "start": 3.026,
+     "end": 3.396
+    },
+    {
+     "text": "hain,",
+     "key": "hain",
+     "emph": false,
+     "hi": "हैं",
+     "start": 3.396,
+     "end": 3.627
+    },
+    {
+     "text": "par",
+     "key": "par",
+     "emph": false,
+     "hi": "पर",
+     "start": 3.7,
+     "end": 3.803
+    },
+    {
+     "text": "ab",
+     "key": "ab",
+     "emph": false,
+     "hi": "अब",
+     "start": 3.863,
+     "end": 4.025
+    },
+    {
+     "text": "inhe",
+     "key": "inhe",
+     "emph": false,
+     "hi": "इन्हें",
+     "start": 4.085,
+     "end": 4.386
+    },
+    {
+     "text": "CHHOONA",
+     "key": "chhoona",
+     "emph": true,
+     "hi": "छूना",
+     "start": 4.409,
+     "end": 4.698
+    },
+    {
+     "text": "MANA",
+     "key": "mana",
+     "emph": true,
+     "hi": "मना",
+     "start": 4.698,
+     "end": 4.987
+    },
+    {
+     "text": "hai!",
+     "key": "hai",
+     "emph": false,
+     "hi": "है",
+     "start": 5.047,
+     "end": 5.09
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "mood": "tense",
+   "start": 42.745,
+   "duration": 7.49,
+   "words": [
+    {
+     "text": "Aap",
+     "key": "aap",
+     "emph": false,
+     "hi": "आप",
+     "start": 0.04,
+     "end": 0.212
+    },
+    {
+     "text": "HAMPI",
+     "key": "hampi",
+     "emph": true,
+     "hi": "हम्पी",
+     "start": 0.235,
+     "end": 0.593
+    },
+    {
+     "text": "gaye",
+     "key": "gaye",
+     "emph": false,
+     "hi": "गए",
+     "start": 0.593,
+     "end": 0.836
+    },
+    {
+     "text": "ho?",
+     "key": "ho",
+     "emph": false,
+     "hi": "हो",
+     "start": 0.836,
+     "end": 1.091
+    },
+    {
+     "text": "Comment",
+     "key": "comment",
+     "emph": false,
+     "hi": "कमेंट",
+     "start": 1.16,
+     "end": 1.445
+    },
+    {
+     "text": "mein",
+     "key": "mein",
+     "emph": false,
+     "hi": "में",
+     "start": 1.445,
+     "end": 1.596
+    },
+    {
+     "text": "batao,",
+     "key": "batao",
+     "emph": false,
+     "hi": "बताओ",
+     "start": 1.596,
+     "end": 2.105
+    },
+    {
+     "text": "aur",
+     "key": "aur",
+     "emph": false,
+     "hi": "और",
+     "start": 2.16,
+     "end": 2.31
+    },
+    {
+     "text": "aise",
+     "key": "aise",
+     "emph": false,
+     "hi": "ऐसे",
+     "start": 2.368,
+     "end": 2.68
+    },
+    {
+     "text": "hi",
+     "key": "hi",
+     "emph": false,
+     "hi": "ही",
+     "start": 2.692,
+     "end": 2.831
+    },
+    {
+     "text": "rahasyon",
+     "key": "rahasyon",
+     "emph": false,
+     "hi": "रहस्यों",
+     "start": 2.843,
+     "end": 3.248
+    },
+    {
+     "text": "ke",
+     "key": "ke",
+     "emph": false,
+     "hi": "के",
+     "start": 3.259,
+     "end": 3.433
+    },
+    {
+     "text": "liye",
+     "key": "liye",
+     "emph": false,
+     "hi": "लिए",
+     "start": 3.456,
+     "end": 3.711
+    },
+    {
+     "text": "ITIHAAS",
+     "key": "itihaas",
+     "emph": true,
+     "hi": "इतिहास",
+     "start": 3.771,
+     "end": 4.28
+    },
+    {
+     "text": "KE",
+     "key": "ke",
+     "emph": true,
+     "hi": "के",
+     "start": 4.28,
+     "end": 4.407
+    },
+    {
+     "text": "BHOOT",
+     "key": "bhoot",
+     "emph": true,
+     "hi": "भूत",
+     "start": 4.407,
+     "end": 4.72
+    },
+    {
+     "text": "ko",
+     "key": "ko",
+     "emph": false,
+     "hi": "को",
+     "start": 4.731,
+     "end": 4.847
+    },
+    {
+     "text": "SUBSCRIBE",
+     "key": "subscribe",
+     "emph": true,
+     "hi": "सब्सक्राइब",
+     "start": 4.847,
+     "end": 5.507
+    },
+    {
+     "text": "karo!",
+     "key": "karo",
+     "emph": false,
+     "hi": "करो",
+     "start": 5.53,
+     "end": 5.865
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "sfx": "boom",
+   "t": 0.0,
+   "gain": 0.5
+  },
+  {
+   "sfx": "shimmer",
+   "t": 0.0,
+   "gain": 0.35
+  },
+  {
+   "sfx": "ding",
+   "t": 3.747,
+   "gain": 0.55
+  },
+  {
+   "sfx": "chime",
+   "t": 4.398,
+   "gain": 0.5
+  },
+  {
+   "sfx": "whoosh",
+   "t": 5.59,
+   "gain": 0.45
+  },
+  {
+   "sfx": "fanfare",
+   "t": 6.166,
+   "gain": 0.5
+  },
+  {
+   "sfx": "stamp",
+   "t": 8.492,
+   "gain": 0.55
+  },
+  {
+   "sfx": "whoosh",
+   "t": 10.63,
+   "gain": 0.45
+  },
+  {
+   "sfx": "pop",
+   "t": 13.849,
+   "gain": 0.45
+  },
+  {
+   "sfx": "stamp",
+   "t": 15.321,
+   "gain": 0.65
+  },
+  {
+   "sfx": "whoosh",
+   "t": 16.99,
+   "gain": 0.45
+  },
+  {
+   "sfx": "pop",
+   "t": 18.052,
+   "gain": 0.45
+  },
+  {
+   "sfx": "chime",
+   "t": 20.052,
+   "gain": 0.55
+  },
+  {
+   "sfx": "heartbeat",
+   "t": 21.19,
+   "gain": 0.45
+  },
+  {
+   "sfx": "thunder",
+   "t": 21.19,
+   "gain": 0.4
+  },
+  {
+   "sfx": "boom",
+   "t": 23.541,
+   "gain": 0.6
+  },
+  {
+   "sfx": "swords",
+   "t": 24.86,
+   "gain": 0.5
+  },
+  {
+   "sfx": "hit",
+   "t": 24.9,
+   "gain": 0.55
+  },
+  {
+   "sfx": "crash",
+   "t": 28.051,
+   "gain": 0.6
+  },
+  {
+   "sfx": "fire",
+   "t": 28.67,
+   "gain": 0.5
+  },
+  {
+   "sfx": "tick",
+   "t": 29.132,
+   "gain": 0.45
+  },
+  {
+   "sfx": "crash",
+   "t": 29.792,
+   "gain": 0.5
+  },
+  {
+   "sfx": "wind",
+   "t": 31.272,
+   "gain": 0.4
+  },
+  {
+   "sfx": "bell",
+   "t": 32.054,
+   "gain": 0.45
+  },
+  {
+   "sfx": "chime",
+   "t": 33.005,
+   "gain": 0.5
+  },
+  {
+   "sfx": "riser",
+   "t": 34.505,
+   "gain": 0.4
+  },
+  {
+   "sfx": "shimmer_dark",
+   "t": 34.545,
+   "gain": 0.5
+  },
+  {
+   "sfx": "chime",
+   "t": 36.997,
+   "gain": 0.6
+  },
+  {
+   "sfx": "whoosh",
+   "t": 37.535,
+   "gain": 0.45
+  },
+  {
+   "sfx": "bell",
+   "t": 37.695,
+   "gain": 0.4
+  },
+  {
+   "sfx": "chime",
+   "t": 39.836,
+   "gain": 0.55
+  },
+  {
+   "sfx": "stamp",
+   "t": 42.353,
+   "gain": 0.6
+  },
+  {
+   "sfx": "heartbeat",
+   "t": 42.745,
+   "gain": 0.45
+  },
+  {
+   "sfx": "chime",
+   "t": 42.98,
+   "gain": 0.45
+  },
+  {
+   "sfx": "pop",
+   "t": 43.905,
+   "gain": 0.6
+  },
+  {
+   "sfx": "whoosh",
+   "t": 46.396,
+   "gain": 0.5
+  },
+  {
+   "sfx": "pop",
+   "t": 47.722,
+   "gain": 0.8
+  },
+  {
+   "sfx": "ding",
+   "t": 47.862,
+   "gain": 0.7
+  }
+ ]
+}

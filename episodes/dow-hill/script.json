@@ -1,0 +1,271 @@
+{
+ "id": "dow-hill",
+ "style": "3d",
+ "voice": "hi-IN-MadhurNeural",
+ "pitch": "-2Hz",
+ "notes": "Facts: Dow Hill is in Kurseong, Darjeeling district, West Bengal. Victoria Boys' School was founded in 1879 (as Dow Hill School; boys only from 1888) and Dow Hill Girls' School dates from the 1890s; both are colonial-era boarding schools in a forested hillside often covered in fog. LEGENDS (folklore and travel accounts, unverified): a headless boy is said to walk a forest road and vanish into the trees (reported by woodcutters); one stretch of road is nicknamed 'Death Road'; footsteps and whispers are said to be heard in the empty school during winter vacations; some tell of a 'lady in grey' with red eyes. There is no evidence for any of these. School authorities have said there has never been any death on the campus.",
+ "scenes": [
+  {
+   "id": "hook",
+   "mood": "creepy",
+   "hi": "दार्जिलिंग के पास एक जंगल, जहाँ कहते हैं एक बिना सिर का लड़का घूमता है!",
+   "en": "*DARJEELING ke paas ek *JUNGLE, jahan kehte hain ek bina *SIR ka *LADKA ghoomta hai!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "wind",
+     "gain": 0.5
+    },
+    {
+     "at": "start",
+     "sfx": "boom",
+     "gain": 0.5
+    },
+    {
+     "at": "sir",
+     "sfx": "hit",
+     "gain": 0.65
+    },
+    {
+     "at": "ladka",
+     "sfx": "ghost",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "place",
+   "mood": "mystery",
+   "hi": "ये है कर्सियांग की डाउ हिल, ऊँचे पेड़, और हर वक़्त धुंध।",
+   "en": "Ye hai *KURSEONG ki *DOW *HILL, oonche ped, aur har waqt *DHUND.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "dow",
+     "sfx": "shimmer_dark",
+     "gain": 0.45
+    },
+    {
+     "at": "dhund",
+     "sfx": "wind",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "id": "school",
+   "mood": "mystery",
+   "hi": "यहाँ 1879 से अंग्रेज़ों के ज़माने के बोर्डिंग स्कूल हैं।",
+   "en": "Yahan *1879 se angrezon ke zamane ke *BOARDING *SCHOOL hain.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "1879",
+     "sfx": "bell",
+     "gain": 0.45
+    },
+    {
+     "at": "school",
+     "sfx": "stamp",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "vacation",
+   "mood": "creepy",
+   "hi": "कहते हैं छुट्टियों में ख़ाली स्कूल में क़दमों की आवाज़ आती है!",
+   "en": "Kehte hain *CHHUTTIYON mein khaali school mein *KADMON ki aawaz aati hai!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "wind",
+     "gain": 0.35
+    },
+    {
+     "at": "chhuttiyon",
+     "sfx": "shimmer_dark",
+     "gain": 0.45
+    },
+    {
+     "at": "kadmon",
+     "sfx": "footsteps",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "deathroad",
+   "mood": "tense",
+   "hi": "और डाउ हिल की एक सड़क को लोग कहते हैं: डेथ रोड!",
+   "en": "Aur Dow Hill ki ek sadak ko log kehte hain: *DEATH *ROAD!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "heartbeat",
+     "gain": 0.45
+    },
+    {
+     "at": "death",
+     "sfx": "hit",
+     "gain": 0.65
+    },
+    {
+     "at": "road",
+     "sfx": "boom",
+     "off": 0.12,
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "id": "woodcutter",
+   "mood": "climax",
+   "hi": "किस्सा है, लकड़हारों ने बिना सिर का लड़का देखा, जो पेड़ों में ग़ायब हो गया!",
+   "en": "Kissa hai, *LAKADHAARON ne bina *SIR ka ladka dekha, jo pedon mein *GAYAB ho gaya!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "creak",
+     "gain": 0.35
+    },
+    {
+     "at": "lakadhaaron",
+     "sfx": "chisel",
+     "gain": 0.45
+    },
+    {
+     "at": "sir",
+     "sfx": "glitch",
+     "gain": 0.5
+    },
+    {
+     "at": "gayab",
+     "sfx": "ghost",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "lady",
+   "mood": "creepy",
+   "hi": "कुछ लोग लाल आँखों वाली एक ग्रे लेडी की बात भी करते हैं!",
+   "en": "Kuch log *LAAL aankhon wali ek *GREY *LADY ki baat bhi karte hain!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "wind",
+     "gain": 0.4
+    },
+    {
+     "at": "laal",
+     "sfx": "shimmer_dark",
+     "gain": 0.55
+    },
+    {
+     "at": "lady",
+     "sfx": "ghost",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "truth",
+   "mood": "mystery",
+   "hi": "सच? कोई सबूत नहीं, और स्कूल कहता है कैंपस में कभी किसी की मौत नहीं हुई।",
+   "en": "*SACH? Koi *SABOOT nahi, aur school kehta hai campus mein kabhi kisi ki *MAUT nahi hui.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "sach",
+     "sfx": "stamp",
+     "gain": 0.55
+    },
+    {
+     "at": "maut",
+     "sfx": "bell",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "mood": "mystery",
+   "hi": "तो फिर ये कहानियाँ आईं कहाँ से? शायद धुंध से, या शायद नहीं!",
+   "en": "To phir ye *KAHANIYAN aayi kahan se? Shayad *DHUND se, ya shayad *NAHI!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "riser",
+     "gain": 0.4
+    },
+    {
+     "at": "dhund",
+     "sfx": "wind",
+     "gain": 0.45
+    },
+    {
+     "at": "nahi",
+     "sfx": "boom",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "mood": "tense",
+   "hi": "आप रात को डेथ रोड पर जाओगे? कमेंट में बताओ, और ऐसे ही रहस्यों के लिए इतिहास के भूत को सब्सक्राइब करो!",
+   "en": "Aap *RAAT ko *DEATH *ROAD par jaoge? Comment mein batao, aur aise hi rahasyon ke liye *ITIHAAS *KE *BHOOT ko *SUBSCRIBE karo!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "heartbeat",
+     "gain": 0.45
+    },
+    {
+     "at": "raat",
+     "sfx": "tick",
+     "gain": 0.45
+    },
+    {
+     "at": "comment",
+     "sfx": "pop",
+     "gain": 0.6
+    },
+    {
+     "at": "itihaas",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.5
+    },
+    {
+     "at": "subscribe",
+     "sfx": "pop",
+     "off": 0.13,
+     "gain": 0.8
+    },
+    {
+     "at": "subscribe",
+     "sfx": "ding",
+     "off": 0.27,
+     "gain": 0.7
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,294 @@
+{
+ "id": "hampi",
+ "style": "3d",
+ "voice": "hi-IN-MadhurNeural",
+ "pitch": "-2Hz",
+ "notes": "Facts: Hampi (Karnataka) was the capital of the Vijayanagara Empire, founded in 1336 by Harihara I and Bukka Raya. Around 1500 historians estimate it was the world's second-largest city after Beijing and probably India's richest. The Portuguese traveller Domingo Paes (visited c. 1520-22) wrote that the city seemed to him as large as Rome and described a street where merchants sold rubies, diamonds, emeralds and pearls. On 23 January 1565 the allied Deccan sultanates defeated Vijayanagara at the Battle of Talikota; Rama Raya was killed and the capital was plundered and burned over several months. The ruins are a UNESCO World Heritage Site (1986). The Ranga Mantapa of the Vittala temple has pillars that give musical notes when tapped; tapping is now prohibited to protect them.",
+ "scenes": [
+  {
+   "id": "hook",
+   "mood": "royal",
+   "hi": "अगर आप 1520 में हम्पी जाते, तो सड़क पर हीरे और मोती बिकते देखते!",
+   "en": "Agar aap *1520 mein *HAMPI jaate, to sadak par *HEERE aur *MOTI bikte dekhte!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "boom",
+     "gain": 0.5
+    },
+    {
+     "at": "start",
+     "sfx": "shimmer",
+     "gain": 0.35
+    },
+    {
+     "at": "heere",
+     "sfx": "ding",
+     "gain": 0.55
+    },
+    {
+     "at": "moti",
+     "sfx": "chime",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "capital",
+   "mood": "royal",
+   "hi": "ये थी विजयनगर की राजधानी, जिसकी नींव 1336 में पड़ी।",
+   "en": "Ye thi *VIJAYANAGARA ki rajdhani, jiski neev *1336 mein padi.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "vijayanagara",
+     "sfx": "fanfare",
+     "gain": 0.5
+    },
+    {
+     "at": "1336",
+     "sfx": "stamp",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "size",
+   "mood": "climax",
+   "hi": "1500 के आसपास, इतिहासकार मानते हैं, ये बीजिंग के बाद दुनिया का दूसरा सबसे बड़ा शहर था!",
+   "en": "*1500 ke aaspaas, itihaaskaar maante hain, ye *BEIJING ke baad duniya ka *DOOSRA sabse bada shehar tha!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "beijing",
+     "sfx": "pop",
+     "gain": 0.45
+    },
+    {
+     "at": "doosra",
+     "sfx": "stamp",
+     "gain": 0.65
+    }
+   ]
+  },
+  {
+   "id": "rome",
+   "mood": "royal",
+   "hi": "पुर्तगाली यात्री डोमिंगो पेस ने लिखा: ये शहर रोम जितना बड़ा है!",
+   "en": "Portugali yatri *DOMINGO *PAES ne likha: ye shehar *ROME jitna bada hai!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "domingo",
+     "sfx": "pop",
+     "gain": 0.45
+    },
+    {
+     "at": "rome",
+     "sfx": "chime",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "talikota",
+   "mood": "tense",
+   "hi": "फिर आया 1565, तालीकोटा की लड़ाई।",
+   "en": "Phir aaya *1565, *TALIKOTA ki ladai.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "heartbeat",
+     "gain": 0.45
+    },
+    {
+     "at": "start",
+     "sfx": "thunder",
+     "gain": 0.4
+    },
+    {
+     "at": "talikota",
+     "sfx": "boom",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "defeat",
+   "mood": "climax",
+   "hi": "दक्कन की सल्तनतों ने मिलकर हमला किया, और विजयनगर हार गया।",
+   "en": "*DAKKAN ki saltanaton ne milkar hamla kiya, aur Vijayanagara *HAAR gaya.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "swords",
+     "gain": 0.5
+    },
+    {
+     "at": "dakkan",
+     "sfx": "hit",
+     "gain": 0.55
+    },
+    {
+     "at": "haar",
+     "sfx": "crash",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "loot",
+   "mood": "sad",
+   "hi": "शहर को महीनों तक लूटा और जलाया गया।",
+   "en": "Shehar ko *MAHINON tak *LOOTA aur jalaya gaya.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "fire",
+     "gain": 0.5
+    },
+    {
+     "at": "mahinon",
+     "sfx": "tick",
+     "gain": 0.45
+    },
+    {
+     "at": "loota",
+     "sfx": "crash",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "ruins",
+   "mood": "sad",
+   "hi": "आज वो शहर खंडहर है, और यूनेस्को विश्व धरोहर।",
+   "en": "Aaj wo shehar *KHANDHAR hai, aur *UNESCO vishwa dharohar.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "wind",
+     "gain": 0.4
+    },
+    {
+     "at": "khandhar",
+     "sfx": "bell",
+     "gain": 0.45
+    },
+    {
+     "at": "unesco",
+     "sfx": "chime",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "mood": "mystery",
+   "hi": "हीरे लुट गए, पर यहाँ के पत्थर आज भी गाते हैं!",
+   "en": "*HEERE lut gaye, par yahan ke *PATTHAR aaj bhi *GAATE hain!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "riser",
+     "gain": 0.4
+    },
+    {
+     "at": "heere",
+     "sfx": "shimmer_dark",
+     "gain": 0.5
+    },
+    {
+     "at": "gaate",
+     "sfx": "chime",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "pillars",
+   "mood": "calm",
+   "hi": "विट्ठल मंदिर के खंभे थपथपाने पर संगीत के सुर देते हैं, पर अब इन्हें छूना मना है!",
+   "en": "*VITTALA mandir ke khambe thapthapane par *SANGEET ke sur dete hain, par ab inhe *CHHOONA *MANA hai!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "vittala",
+     "sfx": "bell",
+     "gain": 0.4
+    },
+    {
+     "at": "sangeet",
+     "sfx": "chime",
+     "gain": 0.55
+    },
+    {
+     "at": "mana",
+     "sfx": "stamp",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "mood": "tense",
+   "hi": "आप हम्पी गए हो? कमेंट में बताओ, और ऐसे ही रहस्यों के लिए इतिहास के भूत को सब्सक्राइब करो!",
+   "en": "Aap *HAMPI gaye ho? Comment mein batao, aur aise hi rahasyon ke liye *ITIHAAS *KE *BHOOT ko *SUBSCRIBE karo!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "heartbeat",
+     "gain": 0.45
+    },
+    {
+     "at": "hampi",
+     "sfx": "chime",
+     "gain": 0.45
+    },
+    {
+     "at": "comment",
+     "sfx": "pop",
+     "gain": 0.6
+    },
+    {
+     "at": "itihaas",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.5
+    },
+    {
+     "at": "subscribe",
+     "sfx": "pop",
+     "off": 0.13,
+     "gain": 0.8
+    },
+    {
+     "at": "subscribe",
+     "sfx": "ding",
+     "off": 0.27,
+     "gain": 0.7
+    }
+   ]
+  }
+ ]
+}
