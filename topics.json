@@ -184,13 +184,15 @@
       "id": "savoy-hotel-mussoorie",
       "title": "Savoy Hotel, Mussoorie — Lady Garnet Orme ka rahasya",
       "type": "india-ghost",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-10"
     },
     {
       "id": "ashoka-kalinga",
       "title": "Kalinga yudh — jisne Ashok ko badal diya",
       "type": "india-history",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-10"
     },
     {
       "id": "pushpak",

@@ -43,6 +43,8 @@ import { TowerOfLondon, towerOfLondonFrames } from "./episodes/tower-of-london/T
 import { KonarkMagnet, konarkMagnetFrames } from "./episodes/konark-magnet/KonarkMagnet";
 import { DowHillEp, dowHillFrames } from "./episodes/dow-hill/DowHill";
 import { Hampi, hampiFrames } from "./episodes/hampi/Hampi";
+import { SavoyMussoorie, savoyMussoorieFrames } from "./episodes/savoy-mussoorie/SavoyMussoorie";
+import { Kalinga, kalingaFrames } from "./episodes/kalinga/Kalinga";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -87,6 +89,8 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="KonarkMagnet" component={KonarkMagnet} durationInFrames={konarkMagnetFrames} fps={FPS} width={W} height={H} />
       <Composition id="DowHill" component={DowHillEp} durationInFrames={dowHillFrames} fps={FPS} width={W} height={H} />
       <Composition id="Hampi" component={Hampi} durationInFrames={hampiFrames} fps={FPS} width={W} height={H} />
+      <Composition id="SavoyMussoorie" component={SavoyMussoorie} durationInFrames={savoyMussoorieFrames} fps={FPS} width={W} height={H} />
+      <Composition id="Kalinga" component={Kalinga} durationInFrames={kalingaFrames} fps={FPS} width={W} height={H} />
       <Composition id="Bhootiya5" component={Bhootiya5} durationInFrames={bhootiya5Frames} fps={FPS} width={1920} height={1080} />
       <Still id="Bhootiya5Thumb" component={Bhootiya5Thumb} width={1280} height={720} />
       <Still id="LogoAvatar" component={LogoAvatar} width={800} height={800} />

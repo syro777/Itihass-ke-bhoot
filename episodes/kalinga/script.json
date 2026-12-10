@@ -1,0 +1,290 @@
+{
+ "id": "kalinga",
+ "style": "3d",
+ "voice": "hi-IN-MadhurNeural",
+ "pitch": "-2Hz",
+ "notes": "Facts: Ashoka, the Maurya emperor (grandson of Chandragupta Maurya), conquered Kalinga (in present-day Odisha) in the eighth year of his reign, probably c. 261 BCE. His own Major Rock Edict XIII says 150,000 people were deported (carried away captive), 100,000 were killed, and many times that number died; it records his deep remorse. He renounced wars of conquest and turned to Dhamma, supporting Buddhism and its spread. LEGEND: the Daya river near Dhauli ran red with blood. His edicts were carved on rocks and pillars in the Brahmi script, which nobody could read for centuries until James Prinsep's decipherment in 1837 (the name 'Asoka' itself was confirmed on the Maski edict found in 1915). The Ashoka Chakra on India's flag and the State Emblem both come from Ashoka's Lion Capital at Sarnath.",
+ "scenes": [
+  {
+   "id": "hook",
+   "mood": "tense",
+   "hi": "अगर आप करीब 261 ईसा पूर्व में कलिंग के सिपाही होते, तो आपके सामने होती मौर्य साम्राज्य की विशाल सेना!",
+   "en": "Agar aap kareeb *261 isa purv mein *KALINGA ke sipahi hote, to aapke saamne hoti *MAURYA samrajya ki vishaal *SENA!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "boom",
+     "gain": 0.55
+    },
+    {
+     "at": "start",
+     "sfx": "rumble",
+     "gain": 0.4
+    },
+    {
+     "at": "kalinga",
+     "sfx": "hit",
+     "gain": 0.5
+    },
+    {
+     "at": "sena",
+     "sfx": "boom",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "king",
+   "mood": "royal",
+   "hi": "सम्राट अशोक ने कलिंग पर हमला किया।",
+   "en": "Samrat *ASHOKA ne Kalinga par *HAMLA kiya.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "ashoka",
+     "sfx": "fanfare",
+     "gain": 0.5
+    },
+    {
+     "at": "hamla",
+     "sfx": "swords",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "war",
+   "mood": "climax",
+   "hi": "भयानक युद्ध हुआ, और अशोक जीत गए।",
+   "en": "Bhayanak *YUDDH hua, aur Ashoka *JEET gaye.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "swords",
+     "gain": 0.5
+    },
+    {
+     "at": "yuddh",
+     "sfx": "boom",
+     "gain": 0.6
+    },
+    {
+     "at": "jeet",
+     "sfx": "stamp",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "cost",
+   "mood": "sad",
+   "hi": "पर अशोक के ही शिलालेख के मुताबिक, एक लाख लोग मारे गए, और डेढ़ लाख बंदी बनाए गए!",
+   "en": "Par Ashoka ke hi *SHILALEKH ke mutabik, *EK *LAKH log maare gaye, aur *DEDH *LAKH bandi banaye gaye!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "shilalekh",
+     "sfx": "chisel",
+     "gain": 0.5
+    },
+    {
+     "at": "lakh",
+     "sfx": "hit",
+     "gain": 0.6
+    },
+    {
+     "at": "dedh",
+     "sfx": "stamp",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "river",
+   "mood": "sad",
+   "hi": "लोककथा है, दया नदी का पानी खून से लाल हो गया।",
+   "en": "*LOKKATHA hai, *DAYA nadi ka paani khoon se *LAAL ho gaya.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "waves",
+     "gain": 0.4
+    },
+    {
+     "at": "daya",
+     "sfx": "shimmer_dark",
+     "gain": 0.45
+    },
+    {
+     "at": "laal",
+     "sfx": "boom",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "remorse",
+   "mood": "sad",
+   "hi": "जीत के बाद, अशोक को गहरा पछतावा हुआ।",
+   "en": "Jeet ke baad, Ashoka ko gehra *PACHHTAVA hua.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "wind",
+     "gain": 0.4
+    },
+    {
+     "at": "pachhtava",
+     "sfx": "bell",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "dhamma",
+   "mood": "calm",
+   "hi": "उन्होंने युद्ध छोड़कर धम्म अपनाया, और बौद्ध धर्म को दूर दूर तक फैलाया।",
+   "en": "Unhone yuddh chhodkar *DHAMMA apnaya, aur *BAUDDH dharm ko door door tak *PHAILAYA.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "dhamma",
+     "sfx": "bell",
+     "gain": 0.5
+    },
+    {
+     "at": "phailaya",
+     "sfx": "chime",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "edicts",
+   "mood": "mystery",
+   "hi": "अपनी बातें उन्होंने पत्थरों पर लिखवाईं, जिन्हें सदियों तक कोई पढ़ नहीं पाया!",
+   "en": "Apni baatein unhone *PATTHARON par likhwayi, jinhe sadiyon tak koi *PADH nahi paya!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "pattharon",
+     "sfx": "chisel",
+     "gain": 0.55
+    },
+    {
+     "at": "padh",
+     "sfx": "shimmer",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "prinsep",
+   "mood": "mystery",
+   "hi": "1837 में जेम्स प्रिंसेप ने आखिरकार ये लिपि पढ़ी!",
+   "en": "*1837 mein *JAMES *PRINSEP ne aakhirkar ye *LIPI padhi!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "1837",
+     "sfx": "tick",
+     "gain": 0.45
+    },
+    {
+     "at": "lipi",
+     "sfx": "ding",
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "mood": "royal",
+   "hi": "और ट्विस्ट? आप अशोक को रोज़ देखते हो: तिरंगे का चक्र और राष्ट्रीय प्रतीक, दोनों उन्हीं से आए!",
+   "en": "Aur *TWIST? Aap Ashoka ko roz dekhte ho: *TIRANGE ka *CHAKRA aur rashtriya *PRATEEK, dono unhi se aaye!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "riser",
+     "gain": 0.4
+    },
+    {
+     "at": "chakra",
+     "sfx": "chime",
+     "gain": 0.55
+    },
+    {
+     "at": "prateek",
+     "sfx": "fanfare",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "mood": "tense",
+   "hi": "आप अशोक की जगह होते तो क्या करते? कमेंट में बताओ, और ऐसे ही रहस्यों के लिए इतिहास के भूत को सब्सक्राइब करो!",
+   "en": "Aap *ASHOKA ki jagah hote to kya karte? Comment mein batao, aur aise hi rahasyon ke liye *ITIHAAS *KE *BHOOT ko *SUBSCRIBE karo!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "heartbeat",
+     "gain": 0.45
+    },
+    {
+     "at": "ashoka",
+     "sfx": "tick",
+     "gain": 0.45
+    },
+    {
+     "at": "comment",
+     "sfx": "pop",
+     "gain": 0.6
+    },
+    {
+     "at": "itihaas",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.5
+    },
+    {
+     "at": "subscribe",
+     "sfx": "pop",
+     "off": 0.13,
+     "gain": 0.8
+    },
+    {
+     "at": "subscribe",
+     "sfx": "ding",
+     "off": 0.27,
+     "gain": 0.7
+    }
+   ]
+  }
+ ]
+}

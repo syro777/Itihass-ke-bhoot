@@ -234,7 +234,7 @@ const GhostBoy: React.FC<{ position: V3; rotY?: number; phase?: number; amt?: nu
 };
 
 /** Lady in grey: translucent, floating, red eyes that light up. */
-const GreyLady: React.FC<{ position: V3; op: number; eyes: number; rotY?: number }> = ({ position, op, eyes, rotY = 0 }) => {
+export const GreyLady: React.FC<{ position: V3; op: number; eyes: number; rotY?: number }> = ({ position, op, eyes, rotY = 0 }) => {
   const f = useCurrentFrame();
   const c = "#b8bccb";
   const m = (o: number) => <meshBasicMaterial color={c} transparent opacity={o * op} depthWrite={false} blending={THREE.AdditiveBlending} side={THREE.DoubleSide} />;

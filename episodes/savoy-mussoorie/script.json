@@ -1,0 +1,300 @@
+{
+ "id": "savoy-mussoorie",
+ "style": "3d",
+ "voice": "hi-IN-MadhurNeural",
+ "pitch": "-2Hz",
+ "notes": "Facts: The Savoy Hotel in Mussoorie (Uttarakhand) was built around 1902 by Cecil D. Lincoln, an Irish barrister, and was a favourite of the British elite. In September 1911 Lady Frances Garnett-Orme, a spiritualist staying there with her companion Eva Mountstephen, was found dead in her room; poisoning was established (sources differ on the poison: strychnine, prussic acid or arsenic). Mountstephen was tried and acquitted (1912); the case was never solved. Accounts say the doctor who had examined the case was later found dead of poisoning too (unverified, rumours only). LEGEND: Lady Orme's ghost is said to wander the hotel's corridors. It is often claimed (unproven) that the case inspired Agatha Christie's first novel, The Mysterious Affair at Styles (1920), in which a woman is poisoned with strychnine.",
+ "scenes": [
+  {
+   "id": "hook",
+   "mood": "creepy",
+   "hi": "मसूरी का एक होटल, जहाँ कहते हैं एक मरी हुई लेडी आज भी अपने क़ातिल को ढूँढती है!",
+   "en": "*MUSSOORIE ka ek *HOTEL, jahan kehte hain ek mari hui *LADY aaj bhi apne *QAATIL ko dhoondhti hai!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "wind",
+     "gain": 0.5
+    },
+    {
+     "at": "start",
+     "sfx": "boom",
+     "gain": 0.5
+    },
+    {
+     "at": "lady",
+     "sfx": "ghost",
+     "gain": 0.55
+    },
+    {
+     "at": "qaatil",
+     "sfx": "hit",
+     "gain": 0.65
+    }
+   ]
+  },
+  {
+   "id": "hotel",
+   "mood": "mystery",
+   "hi": "ये है सैवॉय होटल, 1902 में बना, अंग्रेज़ों का पसंदीदा।",
+   "en": "Ye hai *SAVOY *HOTEL, *1902 mein bana, angrezon ka pasandeeda.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "savoy",
+     "sfx": "chime",
+     "gain": 0.45
+    },
+    {
+     "at": "1902",
+     "sfx": "stamp",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "lady",
+   "mood": "mystery",
+   "hi": "1911 में यहाँ रुकी थीं लेडी गार्नेट ओर्म, अपनी सहेली ईवा के साथ।",
+   "en": "*1911 mein yahan ruki thi *LADY *GARNET *ORME, apni saheli *EVA ke saath.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "garnet",
+     "sfx": "shimmer_dark",
+     "gain": 0.45
+    },
+    {
+     "at": "eva",
+     "sfx": "pop",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "dead",
+   "mood": "tense",
+   "hi": "एक दिन, लेडी ओर्म अपने कमरे में मरी मिलीं।",
+   "en": "Ek din, Lady Orme apne *KAMRE mein *MARI mili.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "heartbeat",
+     "gain": 0.5
+    },
+    {
+     "at": "kamre",
+     "sfx": "creak",
+     "gain": 0.45
+    },
+    {
+     "at": "mari",
+     "sfx": "boom",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "poison",
+   "mood": "climax",
+   "hi": "जाँच में पता चला, उन्हें ज़हर दिया गया था!",
+   "en": "Jaanch mein pata chala, unhe *ZEHAR diya gaya tha!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "jaanch",
+     "sfx": "tick",
+     "gain": 0.4
+    },
+    {
+     "at": "zehar",
+     "sfx": "hit",
+     "gain": 0.7
+    },
+    {
+     "at": "zehar",
+     "sfx": "shimmer_dark",
+     "off": 0.15,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "trial",
+   "mood": "tense",
+   "hi": "शक सहेली ईवा पर गया, मुक़दमा चला, पर वो बरी हो गई।",
+   "en": "*SHAK saheli Eva par gaya, mukadma chala, par wo *BARI ho gayi.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.45
+    },
+    {
+     "at": "shak",
+     "sfx": "stamp",
+     "gain": 0.55
+    },
+    {
+     "at": "bari",
+     "sfx": "bell",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "doctor",
+   "mood": "creepy",
+   "hi": "किस्सा है, कुछ महीने बाद जाँच करने वाला डॉक्टर भी ज़हर से मरा मिला!",
+   "en": "Kissa hai, kuch mahine baad jaanch karne wala *DOCTOR bhi *ZEHAR se mara mila!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "wind",
+     "gain": 0.35
+    },
+    {
+     "at": "doctor",
+     "sfx": "hit",
+     "gain": 0.55
+    },
+    {
+     "at": "zehar",
+     "sfx": "crash",
+     "gain": 0.5
+    },
+    {
+     "at": "mila",
+     "sfx": "ghost",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "unsolved",
+   "mood": "mystery",
+   "hi": "क़ातिल कौन था? आज तक कोई नहीं जानता।",
+   "en": "*QAATIL kaun tha? Aaj tak koi *NAHI janta.",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "riser",
+     "gain": 0.35
+    },
+    {
+     "at": "qaatil",
+     "sfx": "hit",
+     "gain": 0.55
+    },
+    {
+     "at": "nahi",
+     "sfx": "shimmer",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "ghost",
+   "mood": "creepy",
+   "hi": "कहते हैं लेडी ओर्म की आत्मा आज भी होटल के गलियारों में भटकती है!",
+   "en": "Kehte hain Lady Orme ki *AATMA aaj bhi hotel ke *GALIYARON mein bhatakti hai!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "wind",
+     "gain": 0.45
+    },
+    {
+     "at": "aatma",
+     "sfx": "ghost",
+     "gain": 0.6
+    },
+    {
+     "at": "galiyaron",
+     "sfx": "footsteps",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "mood": "royal",
+   "hi": "और ट्विस्ट? कहा जाता है, इसी केस से अगाथा क्रिस्टी को अपने पहले नॉवेल का आइडिया मिला!",
+   "en": "Aur *TWIST? Kaha jata hai, isi case se *AGATHA *CHRISTIE ko apne pehle *NOVEL ka idea mila!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "riser",
+     "gain": 0.4
+    },
+    {
+     "at": "agatha",
+     "sfx": "chime",
+     "gain": 0.5
+    },
+    {
+     "at": "novel",
+     "sfx": "stamp",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "mood": "tense",
+   "hi": "आप उस कमरे में एक रात रुकोगे? कमेंट में बताओ, और ऐसे ही रहस्यों के लिए इतिहास के भूत को सब्सक्राइब करो!",
+   "en": "Aap us *KAMRE mein ek *RAAT rukoge? Comment mein batao, aur aise hi rahasyon ke liye *ITIHAAS *KE *BHOOT ko *SUBSCRIBE karo!",
+   "sfx": [
+    {
+     "at": "start",
+     "sfx": "heartbeat",
+     "gain": 0.45
+    },
+    {
+     "at": "raat",
+     "sfx": "tick",
+     "gain": 0.45
+    },
+    {
+     "at": "comment",
+     "sfx": "pop",
+     "gain": 0.6
+    },
+    {
+     "at": "itihaas",
+     "sfx": "whoosh",
+     "off": -0.12,
+     "gain": 0.5
+    },
+    {
+     "at": "subscribe",
+     "sfx": "pop",
+     "off": 0.13,
+     "gain": 0.8
+    },
+    {
+     "at": "subscribe",
+     "sfx": "ding",
+     "off": 0.27,
+     "gain": 0.7
+    }
+   ]
+  }
+ ]
+}

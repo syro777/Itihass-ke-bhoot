@@ -100,7 +100,7 @@ const Colonnade: React.FC<{ x: number; z0: number; len: number; side: number; br
   );
 };
 
-const BoulderHill: React.FC<{ p: V3; n?: number; R?: number; H?: number; seed?: number }> = ({ p, n = 18, R = 6, H = 6, seed = 1 }) => (
+export const BoulderHill: React.FC<{ p: V3; n?: number; R?: number; H?: number; seed?: number }> = ({ p, n = 18, R = 6, H = 6, seed = 1 }) => (
   <group position={p}>
     {new Array(n).fill(0).map((_, i) => {
       const a = rand(i, seed) * Math.PI * 2;
@@ -117,7 +117,7 @@ const BoulderHill: React.FC<{ p: V3; n?: number; R?: number; H?: number; seed?: 
   </group>
 );
 
-const Elephant: React.FC<{ p: V3; rotY?: number; s?: number; cloth?: string; f?: number }> = ({ p, rotY = 0, s = 1, cloth = "#c0392b", f = 0 }) => {
+export const Elephant: React.FC<{ p: V3; rotY?: number; s?: number; cloth?: string; f?: number }> = ({ p, rotY = 0, s = 1, cloth = "#c0392b", f = 0 }) => {
   const c = "#7a7478";
   const sw = Math.sin(f / 6) * 0.15;
   return (
@@ -175,7 +175,7 @@ const Elephant: React.FC<{ p: V3; rotY?: number; s?: number; cloth?: string; f?:
   );
 };
 
-const Banner: React.FC<{ p: V3; c: string; f: number; fall?: number; emblem?: boolean }> = ({ p, c, f, fall = 0, emblem = false }) => (
+export const Banner: React.FC<{ p: V3; c: string; f: number; fall?: number; emblem?: boolean }> = ({ p, c, f, fall = 0, emblem = false }) => (
   <group position={p} rotation={[0, 0, fall * 1.35]}>
     <mesh position={[0, 2.2, 0]} castShadow>
       <cylinderGeometry args={[0.05, 0.05, 4.4, 6]} />
