@@ -1,0 +1,271 @@
+{
+  "id": "pepsi-water",
+  "style": "3d",
+  "voice": "hi-IN-MadhurNeural",
+  "pitch": "-2Hz",
+  "notes": "Zack-style 'what if' explainer (made with the zackd-director skill's beat workflow, rendered with our own free 3D). Facts: Regular Pepsi in India is labelled about 43 kcal and 10.9 g sugar per 100 ml (retail label, BPNI). 2 L/day = ~218 g sugar (~52 teaspoons of ~4.2 g) and ~860 kcal. WHO (2015): free sugars < 10% of energy (about 50 g/day for an adult), ideally < 5% (~25 g). Colas are ~89% water and studies (some industry-funded) find cola hydrates about as well as water over 24 h, so you would not die of thirst. In-vitro study measured Pepsi pH 2.51; acidic drinks erode enamel (critical pH 5.5). Malik et al. 2010 meta-analysis (Diabetes Care): highest intake of sugar-sweetened beverages (usually 1-2 servings/day) had ~26% higher risk of type 2 diabetes vs lowest. Case reports: chronic hypokalaemia with muscle weakness (myopathy) in people drinking 2-9 L of cola per day (e.g. Cases Journal 2008; BMJ Case Rep 2024). No logo or brand artwork is shown; the bottle is a generic cola.",
+  "scenes": [
+    {
+      "id": "hook",
+      "mood": "tense",
+      "hi": "अगर आप ज़िंदगी भर पानी की जगह सिर्फ़ पेप्सी पियो, तो क्या आप प्यास से मर जाओगे?",
+      "en": "Agar aap *ZINDAGI bhar *PAANI ki jagah sirf *PEPSI piyo, to kya aap *PYAAS se mar jaoge?",
+      "sfx": [
+        {
+          "at": "start",
+          "sfx": "boom",
+          "gain": 0.5
+        },
+        {
+          "at": "paani",
+          "sfx": "splash",
+          "gain": 0.5
+        },
+        {
+          "at": "pepsi",
+          "sfx": "pop",
+          "gain": 0.6
+        },
+        {
+          "at": "pyaas",
+          "sfx": "hit",
+          "gain": 0.55
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "mood": "mystery",
+      "hi": "नहीं! कोला में ज़्यादातर पानी ही होता है, असली खतरा तो चीनी है।",
+      "en": "*NAHI! Cola mein *ZYADATAR paani hi hota hai, asli *KHATRA to *CHEENI hai.",
+      "sfx": [
+        {
+          "at": "start",
+          "sfx": "whoosh",
+          "gain": 0.45,
+          "off": -0.12
+        },
+        {
+          "at": "nahi",
+          "sfx": "stamp",
+          "gain": 0.55
+        },
+        {
+          "at": "zyadatar",
+          "sfx": "shimmer",
+          "gain": 0.4
+        },
+        {
+          "at": "cheeni",
+          "sfx": "hit",
+          "gain": 0.55
+        }
+      ]
+    },
+    {
+      "id": "sugar",
+      "mood": "tense",
+      "hi": "रोज़ दो लीटर पेप्सी मतलब करीब दो सौ बीस ग्राम चीनी, यानी लगभग पचास चम्मच!",
+      "en": "Roz *2 *LITRE Pepsi matlab kareeb do sau *BEES gram *CHEENI, yaani lagbhag *50 *CHAMMACH!",
+      "sfx": [
+        {
+          "at": "start",
+          "sfx": "whoosh",
+          "gain": 0.45,
+          "off": -0.12
+        },
+        {
+          "at": "litre",
+          "sfx": "pop",
+          "gain": 0.5
+        },
+        {
+          "at": "bees",
+          "sfx": "stamp",
+          "gain": 0.55
+        },
+        {
+          "at": "chammach",
+          "sfx": "crash",
+          "gain": 0.45
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "mood": "climax",
+      "hi": "डब्ल्यूएचओ की हद से चार गुना से भी ज़्यादा!",
+      "en": "*WHO ki hadd se *4 *GUNA se bhi zyada!",
+      "sfx": [
+        {
+          "at": "start",
+          "sfx": "riser",
+          "gain": 0.45
+        },
+        {
+          "at": "guna",
+          "sfx": "boom",
+          "gain": 0.6
+        }
+      ]
+    },
+    {
+      "id": "weight",
+      "mood": "tense",
+      "hi": "ऊपर से रोज़ करीब साढ़े आठ सौ एक्स्ट्रा कैलोरी, और बढ़ता वज़न।",
+      "en": "Upar se roz kareeb saadhe *AATH *SAU extra *CALORIE, aur badhta *VAJAN.",
+      "sfx": [
+        {
+          "at": "start",
+          "sfx": "whoosh",
+          "gain": 0.45,
+          "off": -0.12
+        },
+        {
+          "at": "calorie",
+          "sfx": "tick",
+          "gain": 0.5
+        },
+        {
+          "at": "vajan",
+          "sfx": "hit",
+          "gain": 0.55
+        }
+      ]
+    },
+    {
+      "id": "teeth",
+      "mood": "mystery",
+      "hi": "कोला का पीएच करीब ढाई है, जो दांतों की परत घिस सकता है।",
+      "en": "Cola ka *pH kareeb *DHAAI hai, jo *DAANTON ki parat *GHIS sakta hai.",
+      "sfx": [
+        {
+          "at": "start",
+          "sfx": "splash",
+          "gain": 0.45
+        },
+        {
+          "at": "dhaai",
+          "sfx": "glitch",
+          "gain": 0.45
+        },
+        {
+          "at": "ghis",
+          "sfx": "chisel",
+          "gain": 0.5
+        }
+      ]
+    },
+    {
+      "id": "diabetes",
+      "mood": "tense",
+      "hi": "रिसर्च में रोज़ एक दो मीठी ड्रिंक पीने वालों में डायबिटीज़ का खतरा छब्बीस प्रतिशत ज़्यादा मिला।",
+      "en": "Research mein roz ek do meethi drink peene walon mein *DIABETES ka khatra *26 *PERCENT zyada mila.",
+      "sfx": [
+        {
+          "at": "start",
+          "sfx": "whoosh",
+          "gain": 0.45,
+          "off": -0.12
+        },
+        {
+          "at": "diabetes",
+          "sfx": "heartbeat",
+          "gain": 0.5
+        },
+        {
+          "at": "percent",
+          "sfx": "stamp",
+          "gain": 0.55
+        }
+      ]
+    },
+    {
+      "id": "potassium",
+      "mood": "creepy",
+      "hi": "कुछ केस रिपोर्ट्स में, रोज़ कई लीटर कोला से पोटैशियम गिरा और मांसपेशियाँ कमज़ोर हो गईं।",
+      "en": "Kuch *CASE reports mein, roz *KAI *LITRE cola se *POTASSIUM gira aur *MAANSPESHIYAN kamzor ho gayin.",
+      "sfx": [
+        {
+          "at": "start",
+          "sfx": "glitch",
+          "gain": 0.4
+        },
+        {
+          "at": "potassium",
+          "sfx": "geiger",
+          "gain": 0.35
+        },
+        {
+          "at": "maanspeshiyan",
+          "sfx": "hit",
+          "gain": 0.5
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "mood": "climax",
+      "hi": "यानी इतनी पेप्सी आपको प्यासा नहीं मारेगी, पर धीरे धीरे बीमार ज़रूर कर सकती है।",
+      "en": "Yaani itni Pepsi aapko *PYAASA nahi maaregi, par dheere dheere *BIMAAR zaroor kar sakti hai.",
+      "sfx": [
+        {
+          "at": "start",
+          "sfx": "riser",
+          "gain": 0.45
+        },
+        {
+          "at": "pyaasa",
+          "sfx": "whoosh",
+          "gain": 0.45
+        },
+        {
+          "at": "bimaar",
+          "sfx": "boom",
+          "gain": 0.6
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "mood": "tense",
+      "hi": "आप रोज़ कितनी कोल्ड ड्रिंक पीते हो? कमेंट में बताओ, और ऐसे ही रहस्यों के लिए इतिहास के भूत को सब्सक्राइब करो!",
+      "en": "Aap roz *KITNI cold drink peete ho? Comment mein batao, aur aise hi rahasyon ke liye *ITIHAAS *KE *BHOOT ko *SUBSCRIBE karo!",
+      "sfx": [
+        {
+          "at": "start",
+          "sfx": "heartbeat",
+          "gain": 0.45
+        },
+        {
+          "at": "kitni",
+          "sfx": "tick",
+          "gain": 0.45
+        },
+        {
+          "at": "comment",
+          "sfx": "pop",
+          "gain": 0.6
+        },
+        {
+          "at": "itihaas",
+          "sfx": "whoosh",
+          "gain": 0.5,
+          "off": -0.12
+        },
+        {
+          "at": "subscribe",
+          "sfx": "pop",
+          "gain": 0.8,
+          "off": 0.13
+        },
+        {
+          "at": "subscribe",
+          "sfx": "ding",
+          "gain": 0.7,
+          "off": 0.27
+        }
+      ]
+    }
+  ]
+}

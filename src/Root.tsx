@@ -45,6 +45,7 @@ import { DowHillEp, dowHillFrames } from "./episodes/dow-hill/DowHill";
 import { Hampi, hampiFrames } from "./episodes/hampi/Hampi";
 import { SavoyMussoorie, savoyMussoorieFrames } from "./episodes/savoy-mussoorie/SavoyMussoorie";
 import { Kalinga, kalingaFrames } from "./episodes/kalinga/Kalinga";
+import { PepsiWater, pepsiWaterFrames } from "./episodes/pepsi-water/PepsiWater";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -91,6 +92,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="Hampi" component={Hampi} durationInFrames={hampiFrames} fps={FPS} width={W} height={H} />
       <Composition id="SavoyMussoorie" component={SavoyMussoorie} durationInFrames={savoyMussoorieFrames} fps={FPS} width={W} height={H} />
       <Composition id="Kalinga" component={Kalinga} durationInFrames={kalingaFrames} fps={FPS} width={W} height={H} />
+      <Composition id="PepsiWater" component={PepsiWater} durationInFrames={pepsiWaterFrames} fps={FPS} width={W} height={H} />
       <Composition id="Bhootiya5" component={Bhootiya5} durationInFrames={bhootiya5Frames} fps={FPS} width={1920} height={1080} />
       <Still id="Bhootiya5Thumb" component={Bhootiya5Thumb} width={1280} height={720} />
       <Still id="LogoAvatar" component={LogoAvatar} width={800} height={800} />

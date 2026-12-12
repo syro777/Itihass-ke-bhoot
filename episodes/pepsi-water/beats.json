@@ -1,0 +1,229 @@
+{
+ "project_name": "pepsi-water",
+ "topic": "What if you drank Pepsi instead of water for the rest of your life?",
+ "aspect_ratio": "9:16",
+ "style_preset": "zackd_3d_stylized (rendered with the channel's free Three.js Studio pipeline, not MuAPI)",
+ "narrator_voice": "hi-IN-MadhurNeural +8%",
+ "beats": [
+  {
+   "beat_id": "beat_1",
+   "scene": "hook",
+   "narration": "Agar aap *ZINDAGI bhar *PAANI ki jagah sirf *PEPSI piyo, to kya aap *PYAAS se mar jaoge?",
+   "hook": true,
+   "shots": [
+    {
+     "shot_id": "beat_1_a",
+     "type": "wide",
+     "scene_description": "You-bean points at a 2 L COLA bottle next to a crossed-out water glass",
+     "camera_move": "push_in",
+     "zoom_impact": false
+    },
+    {
+     "shot_id": "beat_1_b",
+     "type": "macro_cross_section",
+     "scene_description": "Close-up: bean gulps from the bottle",
+     "camera_move": "impact_zoom",
+     "zoom_impact": true
+    }
+   ]
+  },
+  {
+   "beat_id": "beat_2",
+   "scene": "water",
+   "narration": "*NAHI! Cola mein *ZYADATAR paani hi hota hai, asli *KHATRA to *CHEENI hai.",
+   "hook": false,
+   "shots": [
+    {
+     "shot_id": "beat_2_a",
+     "type": "wide",
+     "scene_description": "X-ray bottle: ~89% water column fills",
+     "camera_move": "push_in",
+     "zoom_impact": false
+    },
+    {
+     "shot_id": "beat_2_b",
+     "type": "macro_cross_section",
+     "scene_description": "Macro: sugar layer and cubes on top of the water",
+     "camera_move": "tilt_down",
+     "zoom_impact": true
+    }
+   ]
+  },
+  {
+   "beat_id": "beat_3",
+   "scene": "sugar",
+   "narration": "Roz *2 *LITRE Pepsi matlab kareeb do sau *BEES gram *CHEENI, yaani lagbhag *50 *CHAMMACH!",
+   "hook": false,
+   "shots": [
+    {
+     "shot_id": "beat_3_a",
+     "type": "wide",
+     "scene_description": "Bottle beside a 220 g sugar pile on a dark mat",
+     "camera_move": "push_in",
+     "zoom_impact": false
+    },
+    {
+     "shot_id": "beat_3_b",
+     "type": "macro_cross_section",
+     "scene_description": "Macro: 50 heaped spoons pop in",
+     "camera_move": "dolly_down",
+     "zoom_impact": true
+    }
+   ]
+  },
+  {
+   "beat_id": "beat_4",
+   "scene": "who",
+   "narration": "*WHO ki hadd se *4 *GUNA se bhi zyada!",
+   "hook": false,
+   "shots": [
+    {
+     "shot_id": "beat_4_a",
+     "type": "wide",
+     "scene_description": "Bar chart: green WHO 50 g bar vs red 220 g bar rising",
+     "camera_move": "handheld_push",
+     "zoom_impact": false
+    },
+    {
+     "shot_id": "beat_4_b",
+     "type": "macro_cross_section",
+     "scene_description": "Red bar towers over the stamp",
+     "camera_move": "impact_zoom",
+     "zoom_impact": true
+    }
+   ]
+  },
+  {
+   "beat_id": "beat_5",
+   "scene": "weight",
+   "narration": "Upar se roz kareeb saadhe *AATH *SAU extra *CALORIE, aur badhta *VAJAN.",
+   "hook": false,
+   "shots": [
+    {
+     "shot_id": "beat_5_a",
+     "type": "wide",
+     "scene_description": "Bean on a bathroom scale, dial spins, body widens",
+     "camera_move": "push_in",
+     "zoom_impact": false
+    },
+    {
+     "shot_id": "beat_5_b",
+     "type": "macro_cross_section",
+     "scene_description": "Low angle on the wider bean",
+     "camera_move": "orbit",
+     "zoom_impact": true
+    }
+   ]
+  },
+  {
+   "beat_id": "beat_6",
+   "scene": "teeth",
+   "narration": "Cola ka *pH kareeb *DHAAI hai, jo *DAANTON ki parat *GHIS sakta hai.",
+   "hook": false,
+   "shots": [
+    {
+     "shot_id": "beat_6_a",
+     "type": "wide",
+     "scene_description": "Tooth cross-section in a cola bath, pH chip",
+     "camera_move": "push_in",
+     "zoom_impact": false
+    },
+    {
+     "shot_id": "beat_6_b",
+     "type": "macro_cross_section",
+     "scene_description": "Macro: enamel layer browns and pits",
+     "camera_move": "tilt_down",
+     "zoom_impact": true
+    }
+   ]
+  },
+  {
+   "beat_id": "beat_7",
+   "scene": "diabetes",
+   "narration": "Research mein roz ek do meethi drink peene walon mein *DIABETES ka khatra *26 *PERCENT zyada mila.",
+   "hook": false,
+   "shots": [
+    {
+     "shot_id": "beat_7_a",
+     "type": "wide",
+     "scene_description": "Inside a blood vessel: red cells and sugar cubes stream past",
+     "camera_move": "fly_through",
+     "zoom_impact": false
+    },
+    {
+     "shot_id": "beat_7_b",
+     "type": "macro_cross_section",
+     "scene_description": "Bean with glucose meter reading HIGH",
+     "camera_move": "cut_in",
+     "zoom_impact": true
+    }
+   ]
+  },
+  {
+   "beat_id": "beat_8",
+   "scene": "potassium",
+   "narration": "Kuch *CASE reports mein, roz *KAI *LITRE cola se *POTASSIUM gira aur *MAANSPESHIYAN kamzor ho gayin.",
+   "hook": false,
+   "shots": [
+    {
+     "shot_id": "beat_8_a",
+     "type": "wide",
+     "scene_description": "K+ battery drains beside the bean",
+     "camera_move": "push_in",
+     "zoom_impact": false
+    },
+    {
+     "shot_id": "beat_8_b",
+     "type": "macro_cross_section",
+     "scene_description": "Bean kneels, muscles weak",
+     "camera_move": "pull_back",
+     "zoom_impact": true
+    }
+   ]
+  },
+  {
+   "beat_id": "beat_9",
+   "scene": "twist",
+   "narration": "Yaani itni Pepsi aapko *PYAASA nahi maaregi, par dheere dheere *BIMAAR zaroor kar sakti hai.",
+   "hook": false,
+   "shots": [
+    {
+     "shot_id": "beat_9_a",
+     "type": "wide",
+     "scene_description": "Health bar drains, skin turns greenish",
+     "camera_move": "push_in",
+     "zoom_impact": false
+    },
+    {
+     "shot_id": "beat_9_b",
+     "type": "macro_cross_section",
+     "scene_description": "Water drop vs cola",
+     "camera_move": "impact_zoom",
+     "zoom_impact": true
+    }
+   ]
+  },
+  {
+   "beat_id": "beat_10",
+   "scene": "cta",
+   "narration": "Aap roz *KITNI cold drink peete ho? Comment mein batao, aur aise hi rahasyon ke liye *ITIHAAS *KE *BHOOT ko *SUBSCRIBE karo!",
+   "hook": false,
+   "shots": [
+    {
+     "shot_id": "beat_10_a",
+     "type": "wide",
+     "scene_description": "Water glass vs cola bottle, ROZ! / KABHI KABHI poll",
+     "camera_move": "push_in",
+     "zoom_impact": false
+    },
+    {
+     "shot_id": "beat_10_b",
+     "type": "macro_cross_section",
+     "scene_description": "Channel card",
+     "camera_move": "static",
+     "zoom_impact": true
+    }
+   ]
+  }
+ ]
+}
