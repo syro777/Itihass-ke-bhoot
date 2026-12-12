@@ -260,8 +260,8 @@ const HookSet: React.FC<{ f: number; p: WP }> = ({ f, p }) => {
       )}
       {!drink && (
         <>
-          <Pedestal p={[-0.95, 0, 0.35]} h={0.8} />
-          <Glass p={[-0.95, 0.8, 0.35]} s={1.4} crossed={x} />
+          <Pedestal p={[-0.85, 0, 0.35]} h={0.8} />
+          <Glass p={[-0.85, 0.8, 0.35]} s={1.4} crossed={x} />
         </>
       )}
     </>
@@ -530,7 +530,7 @@ const RED = "#b01818";
 const DARK = "#22324a";
 
 export const SCENES = makeScenes(World, {
-  hook: sh([0.15, 1.45, 5.8], [0.1, 1.4, 4.9], [0, 1.05, 0], [0, 1.05, 0], {
+  hook: sh([0.15, 1.45, 5.9], [0.1, 1.4, 5.3], [0, 1.05, 0], [0, 1.05, 0], {
     entry: false,
     x: { xAt: "pepsi" },
     cut: { at: "pyaas", p: [[0.8, 1.6, 2.6], [0.7, 1.6, 2.2]], l: [[-0.25, 1.45, 0], [-0.25, 1.45, 0]], x: { drink: true } },
@@ -544,7 +544,7 @@ export const SCENES = makeScenes(World, {
   sugar: sh([0, 2.2, 4.2], [0, 2.0, 3.7], [0, 0.55, -0.4], [0, 0.5, -0.4], {
     x: { set: "spoons", pileAt: "bees", spoonAt: "yaani" },
     cut: { at: "yaani", p: [[0.5, 1.5, 2.6], [0.4, 1.35, 2.2]], l: [[0, 0.1, 0.5], [0, 0.1, 0.5]] },
-    ov: [tag("ROZ 2 LITRE", "litre", { size: 60, until: "bees" }), stamp("~220 GRAM CHEENI", "bees", { size: 90, until: "yaani" }), stamp("50 CHAMMACH!", "chammach", { size: 74 })],
+    ov: [tag("ROZ 2 LITRE", "litre", { size: 60, until: "bees" }), stamp("~220 GRAM CHEENI", "bees", { size: 68, until: "yaani" }), stamp("50 CHAMMACH!", "chammach", { size: 74 })],
   }),
   who: sh([0, 1.5, 6.2], [0, 1.45, 5.5], [0, 1.15, 0], [0, 1.15, 0], {
     shake: 0.01,
